@@ -34,10 +34,17 @@ ORIGINAL_PATH = os.path.join(DATA_DIR, "original_titles.json")
 # 开源仓库的数据地址 (运行时实时读取最新译名包; 改仓库名/分支后同步修改这里)
 REPO = "superxyline/epic-lib-cn"
 BRANCH = "main"
-ONLINE_URLS = [
-    f"https://cdn.jsdelivr.net/gh/{REPO}@{BRANCH}/data/community_names.json",
-    f"https://raw.githubusercontent.com/{REPO}/{BRANCH}/data/community_names.json",
-]
+# 在线数据文件: {本地缓存路径: [候选URL(按优先级)]}
+ONLINE_FILES = {
+    ONLINE_CACHE_PATH: [
+        f"https://cdn.jsdelivr.net/gh/{REPO}@{BRANCH}/data/community_names.json",
+        f"https://raw.githubusercontent.com/{REPO}/{BRANCH}/data/community_names.json",
+    ],
+    os.path.join(DATA_DIR, "name_map.online.json"): [
+        f"https://cdn.jsdelivr.net/gh/{REPO}@{BRANCH}/data/name_map.json",
+        f"https://raw.githubusercontent.com/{REPO}/{BRANCH}/data/name_map.json",
+    ],
+}
 
 LAUNCHER_EXE = "EpicGamesLauncher.exe"
 TEN_YEARS_MS = 315360000000
@@ -79,19 +86,22 @@ def load_json(path, default=None):
 
 
 def fetch_online(timeout=8):
-    """拉取在线社区译名包; 任一源成功即返回 dict, 全部失败返回 None。"""
-    for url in ONLINE_URLS:
-        try:
-            req = urllib.request.Request(url, headers={"User-Agent": "EpicLibCN"})
-            with urllib.request.urlopen(req, timeout=timeout) as resp:
-                data = json.loads(resp.read().decode("utf-8"))
-            if isinstance(data, dict) and data:
-                json.dump(data, open(ONLINE_CACHE_PATH, "w", encoding="utf-8"),
-                          ensure_ascii=False, indent=1)
-                return data
-        except Exception:
-            continue
-    return None
+    """拉取全部在线数据文件(社区译名包+Steam官方映射); 返回成功拉取的文件数。"""
+    ok = 0
+    for cache_path, urls in ONLINE_FILES.items():
+        for url in urls:
+            try:
+                req = urllib.request.Request(url, headers={"User-Agent": "EpicLibCN"})
+                with urllib.request.urlopen(req, timeout=timeout) as resp:
+                    data = json.loads(resp.read().decode("utf-8"))
+                if isinstance(data, dict) and data:
+                    json.dump(data, open(cache_path, "w", encoding="utf-8"),
+                              ensure_ascii=False, indent=1)
+                    ok += 1
+                    break
+            except Exception:
+                continue
+    return ok
 
 
 def launcher_running():
@@ -133,12 +143,27 @@ class App:
         for b in (self.btn_scan, self.btn_online, self.btn_apply, self.btn_restore, self.btn_import):
             b.pack(side="left", padx=3)
 
+        search_bar = ttk.Frame(top)
+        search_bar.pack(fill="x", pady=(0, 2))
+        ttk.Label(search_bar, text="搜索:").pack(side="left")
+        self.search_var = tk.StringVar()
+        self.search_var.trace_add("write", lambda *_: self.filter_tree())
+        self.ent_search = ttk.Entry(search_bar, textvariable=self.search_var)
+        self.ent_search.pack(side="left", fill="x", expand=True, padx=6)
+        ttk.Label(search_bar, text="双击行可编辑译名", foreground="#888").pack(side="left")
+
         cols = ("orig", "new", "src")
-        self.tree = ttk.Treeview(self.root, columns=cols, show="headings", height=18)
+        tree_wrap = ttk.Frame(self.root)
+        tree_wrap.pack(fill="both", expand=True, padx=6)
+        self.tree = ttk.Treeview(tree_wrap, columns=cols, show="headings", height=18)
+        vsb = ttk.Scrollbar(tree_wrap, orient="vertical", command=self.tree.yview)
+        self.tree.configure(yscrollcommand=vsb.set)
         for c, w, t in (("orig", 340, "当前显示名"), ("new", 300, "汉化名"), ("src", 110, "来源")):
             self.tree.heading(c, text=t)
             self.tree.column(c, width=w, anchor="w")
-        self.tree.pack(fill="both", expand=True, padx=6)
+        vsb.pack(side="right", fill="y")
+        self.tree.pack(side="left", fill="both", expand=True)
+        self.tree.bind("<Double-1>", self.on_edit)
 
         bottom = ttk.Frame(self.root, padding=6)
         bottom.pack(fill="x")
@@ -186,12 +211,12 @@ class App:
     def build_map(self):
         custom = load_json(CUSTOM_PATH, {}) or {}
         community = load_json(COMMUNITY_PATH, {}) or {}
-        online = load_json(ONLINE_CACHE_PATH, None)
-        if online is None:
-            online = load_json(ONLINE_CACHE_PATH, {}) or {}
+        online = load_json(ONLINE_CACHE_PATH, {}) or {}
+        online_steam = load_json(os.path.join(DATA_DIR, "name_map.online.json"), {}) or {}
         name_map = load_json(NAME_MAP_PATH, {}) or {}
         merged = {}
-        for src, weight in ((community, 1), (name_map, 2), (online, 3), (custom, 4)):
+        # 顺序=优先级(后者覆盖前者): 内置社区包 < 本地Steam映射 < 在线社区包 < 在线Steam映射 < 本机自定义
+        for src, weight in ((community, 1), (name_map, 2), (online, 3), (online_steam, 4), (custom, 5)):
             for k, v in src.items():
                 cn = v.get("cn") if isinstance(v, dict) else v
                 if isinstance(cn, str) and cn.strip():
@@ -233,17 +258,65 @@ class App:
         return None
 
     def _fill(self, rows):
+        self.rows = rows
+        self.filter_tree()
+
+    def filter_tree(self):
+        """按搜索词过滤显示 (匹配原名/汉化名/来源, 不分大小写)。"""
+        kw = (self.search_var.get() or "").strip().lower()
         self.tree.delete(*self.tree.get_children())
-        for iid, orig, new, src in rows:
+        shown = 0
+        for iid, orig, new, src in self.rows:
+            if kw and kw not in orig.lower() and kw not in new.lower() and kw not in src.lower():
+                continue
             tag = "cn" if has_cn(new) else ""
-            self.tree.insert("", "end", values=(orig, new, src), tags=(tag,))
+            self.tree.insert("", "end", iid=iid, values=(orig, new, src), tags=(tag,))
+            shown += 1
         self.tree.tag_configure("cn", foreground="#060")
+
+    def on_edit(self, event):
+        """双击行: 手动编辑该游戏的译名 (写入本机自定义映射, 优先级最高)。"""
+        sel = self.tree.selection()
+        if not sel:
+            return
+        iid = sel[0]
+        vals = self.tree.item(iid, "values")
+        if not vals:
+            return
+        orig, cur, _src = vals
+        dlg = tk.Toplevel(self.root)
+        dlg.title("编辑译名")
+        dlg.geometry("460x150")
+        dlg.transient(self.root)
+        dlg.grab_set()
+        ttk.Label(dlg, text=f"原名: {orig}", wraplength=430, foreground="#555").pack(anchor="w", padx=10, pady=(10, 4))
+        ttk.Label(dlg, text="汉化名 (留空=恢复原名):").pack(anchor="w", padx=10)
+        var = tk.StringVar(value="" if cur == orig else cur)
+        ent = ttk.Entry(dlg, textvariable=var)
+        ent.pack(fill="x", padx=10, pady=4)
+        ent.focus_set()
+
+        def save():
+            cn = var.get().strip()
+            custom = load_json(CUSTOM_PATH, {}) or {}
+            if cn:
+                custom[norm_compat(orig)] = cn
+            else:
+                custom.pop(norm_compat(orig), None)
+            json.dump(custom, open(CUSTOM_PATH, "w", encoding="utf-8"),
+                      ensure_ascii=False, indent=1, sort_keys=True)
+            dlg.destroy()
+            self.set_status("译名已保存到本机自定义映射 (一键汉化后生效)", "#060")
+            self.run(self.scan)
+
+        ttk.Button(dlg, text="保存", command=save).pack(pady=6)
+        dlg.bind("<Return>", lambda e: save())
 
     def refresh_online(self, after=False):
         self.set_status("拉取在线译名包...")
-        data = fetch_online()
-        if data:
-            self.set_status(f"在线译名包已更新 ({len(data)} 条)", "#060")
+        n = fetch_online()
+        if n:
+            self.set_status(f"在线数据已更新 ({n}/{len(ONLINE_FILES)} 个文件)", "#060")
         else:
             self.set_status("在线译名包不可达, 使用内置数据", "#a60")
         return ("scan",) if after else None
@@ -358,7 +431,7 @@ def norm_compat(s):
 
 
 def src_name(weight):
-    return {1: "内置社区包", 2: "Steam官方", 3: "在线社区包", 4: "本机自定义"}[weight]
+    return {1: "内置社区包", 2: "Steam官方", 3: "在线社区包", 4: "Steam官方", 5: "本机自定义"}[weight]
 
 
 def main():

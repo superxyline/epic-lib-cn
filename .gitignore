@@ -18,3 +18,4 @@ data/map_final.txt
 data/steam_chinese_checker.json
 data/*.html
 data/*_test.json
+data/name_map.online.json
