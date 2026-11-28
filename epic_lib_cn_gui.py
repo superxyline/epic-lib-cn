@@ -352,10 +352,19 @@ class App:
                     originals[iid] = {"title": title,
                                       "expiresAt": entry.get("expiresAt"),
                                       "cachedAt": entry.get("cachedAt")}
-                if title and not has_cn(title):
+                if "《" in title or "》" in title:
+                    cleaned = clean_title_compat(title)
+                    if cleaned != title:  # 官方中文标题去书名号, 统一风格
+                        item["title"] = cleaned
+                        entry["expiresAt"] = now + TEN_YEARS_MS
+                        changed += 1
+                        title = cleaned
+                if title and has_cn(title):
+                    pass  # 已是中文, 保留
+                elif title:
                     cn = (merged.get(norm_compat(title)) or {}).get("cn")
                     if cn:
-                        item["title"] = cn
+                        item["title"] = clean_title_compat(cn)
                         entry["expiresAt"] = now + TEN_YEARS_MS
                         changed += 1
             if i % 40 == 0:

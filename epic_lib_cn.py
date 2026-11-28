@@ -295,6 +295,12 @@ def kill_launcher():
     time.sleep(4)
 
 
+
+def clean_title(s):
+    """去除书名号 (Epic 官方中文标题自带《》), 统一与其他来源一致的命名风格。"""
+    out = s.replace("《", "").replace("》", "")
+    return re.sub(r"\s+", " ", out).strip()
+
 def load_community():
     """内置社区译名包 (与 GUI 版共用)。"""
     path = os.path.join(DATA_DIR, "community_names.json")
@@ -333,7 +339,7 @@ def cmd_apply(args):
         if not ex or not ex.get("cn"):
             name_map[k] = v
 
-    changed, kept_official, unmatched = 0, 0, []
+    changed, kept_official, unmatched, cleaned_n = 0, 0, [], 0
     now_ms = int(time.time() * 1000)
     for iid in owned:
         entry = catalog["items"].get(iid)
@@ -357,7 +363,17 @@ def cmd_apply(args):
                 "expiresAt": entry.get("expiresAt"),
                 "cachedAt": entry.get("cachedAt"),
             }
-        if not title or CN_RE.search(title):
+        if not title:
+            continue
+        # 统一去除书名号 (Epic 官方标题自带《》), 不论内容是否中文
+        if "《" in title or "》" in title:
+            cleaned = clean_title(title)
+            if cleaned != title:
+                item["title"] = cleaned
+                entry["expiresAt"] = now_ms + TEN_YEARS_MS
+                cleaned_n += 1
+                title = cleaned
+        if CN_RE.search(title):
             kept_official += 1
             continue
         key = norm(title)
@@ -373,7 +389,7 @@ def cmd_apply(args):
     save_json(ORIGINAL_PATH, originals)
     total = kept_official + changed + len(unmatched)
     print(f"写回完成: 共 {total} 个库内游戏")
-    print(f"  Epic 官方中文(保留): {kept_official}")
+    print(f"  Epic 官方中文(保留): {kept_official} (去书名号统一: {cleaned_n})")
     print(f"  本次汉化(Steam映射/自定义): {changed}")
     print(f"  未匹配到中文名(留英文): {len(unmatched)}")
     if unmatched:

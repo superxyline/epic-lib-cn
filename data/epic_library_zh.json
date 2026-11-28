@@ -292,6 +292,11 @@
    "source": "none"
   },
   {
+   "en": "Bread and Fred",
+   "zh": "Bread and Fred",
+   "source": "none"
+  },
+  {
    "en": "Breathedge",
    "zh": "呼吸边缘",
    "source": "community"
@@ -762,6 +767,11 @@
    "source": "community"
   },
   {
+   "en": "Evoland传奇版",
+   "zh": "Evoland传奇版",
+   "source": "epic"
+  },
+  {
    "en": "Eximius: Seize the Frontline",
    "zh": "Eximius: Seize the Frontline",
    "source": "none"
@@ -899,7 +909,7 @@
   {
    "en": "Frostpunk",
    "zh": "冰汽时代",
-   "source": "steam"
+   "source": "community"
   },
   {
    "en": "Galactic Civilizations III",
@@ -1364,7 +1374,7 @@
   {
    "en": "Loop Hero",
    "zh": "循环勇士",
-   "source": "steam"
+   "source": "community"
   },
   {
    "en": "LOVE",
@@ -1559,7 +1569,7 @@
   {
    "en": "My Time at Portia",
    "zh": "波西亚时光",
-   "source": "steam"
+   "source": "community"
   },
   {
    "en": "NBA 2K21",
@@ -2763,7 +2773,7 @@
   },
   {
    "en": "《Astro Duel 2》",
-   "zh": "《Astro Duel 2》",
+   "zh": "Astro Duel 2",
    "source": "none"
   },
   {
@@ -2792,18 +2802,13 @@
    "source": "community"
   },
   {
-   "en": "《Evoland》传奇版",
-   "zh": "《Evoland》传奇版",
-   "source": "epic"
-  },
-  {
    "en": "《Figment 2: Creed Valley》",
    "zh": "虚构世界2：信念峡谷",
    "source": "community"
   },
   {
    "en": "《Filament》",
-   "zh": "《Filament》",
+   "zh": "Filament",
    "source": "none"
   },
   {
@@ -2818,7 +2823,7 @@
   },
   {
    "en": "《INSIDE》",
-   "zh": "《INSIDE》",
+   "zh": "INSIDE",
    "source": "none"
   },
   {
@@ -2843,7 +2848,7 @@
   },
   {
    "en": "《Mutazione》",
-   "zh": "《Mutazione》",
+   "zh": "Mutazione",
    "source": "none"
   },
   {
@@ -2863,7 +2868,7 @@
   },
   {
    "en": "《Return to Ash》",
-   "zh": "《Return to Ash》",
+   "zh": "Return to Ash",
    "source": "none"
   },
   {
@@ -2873,7 +2878,7 @@
   },
   {
    "en": "《Rogue Waters》",
-   "zh": "《Rogue Waters》",
+   "zh": "Rogue Waters",
    "source": "none"
   },
   {
@@ -2883,7 +2888,7 @@
   },
   {
    "en": "《Slain: Back From Hell》",
-   "zh": "《Slain: Back From Hell》",
+   "zh": "Slain: Back From Hell",
    "source": "none"
   },
   {
@@ -2893,12 +2898,12 @@
   },
   {
    "en": "《Sorry We’re Closed》",
-   "zh": "《Sorry We’re Closed》",
+   "zh": "Sorry We’re Closed",
    "source": "none"
   },
   {
    "en": "《TOEM》",
-   "zh": "《TOEM》",
+   "zh": "TOEM",
    "source": "none"
   },
   {
@@ -2928,7 +2933,7 @@
   },
   {
    "en": "《while True: learn()》",
-   "zh": "《while True: learn()》",
+   "zh": "while True: learn()",
    "source": "none"
   },
   {
@@ -2937,48 +2942,13 @@
    "source": "community"
   },
   {
-   "en": "《割草模拟器》/ Lawn Mowing Simulator",
-   "zh": "《割草模拟器》/ Lawn Mowing Simulator",
-   "source": "epic"
-  },
-  {
-   "en": "《孤星猎人》",
-   "zh": "《孤星猎人》",
-   "source": "epic"
-  },
-  {
-   "en": "《幽灵行者 2》",
-   "zh": "《幽灵行者 2》",
-   "source": "epic"
-  },
-  {
-   "en": "《战舰世界》",
-   "zh": "《战舰世界》",
-   "source": "epic"
-  },
-  {
-   "en": "《波坦尼庄园》",
-   "zh": "《波坦尼庄园》",
-   "source": "epic"
-  },
-  {
-   "en": "《荒野的召唤：垂钓者™》",
-   "zh": "《荒野的召唤：垂钓者™》",
-   "source": "epic"
-  },
-  {
-   "en": "《赤痕·：夜之仪式》",
-   "zh": "《赤痕·：夜之仪式》",
-   "source": "epic"
-  },
-  {
-   "en": "《龙腾世纪：审判》年度版",
-   "zh": "《龙腾世纪：审判》年度版",
-   "source": "epic"
-  },
-  {
    "en": "全面战争：三国",
    "zh": "全面战争：三国",
+   "source": "epic"
+  },
+  {
+   "en": "割草模拟器/ Lawn Mowing Simulator",
+   "zh": "割草模拟器/ Lawn Mowing Simulator",
    "source": "epic"
   },
   {
@@ -3002,13 +2972,28 @@
    "source": "epic"
   },
   {
+   "en": "孤星猎人",
+   "zh": "孤星猎人",
+   "source": "epic"
+  },
+  {
    "en": "巨兽战争：狂暴版",
    "zh": "巨兽战争：狂暴版",
    "source": "epic"
   },
   {
+   "en": "幽灵行者 2",
+   "zh": "幽灵行者 2",
+   "source": "epic"
+  },
+  {
    "en": "心灵警探",
    "zh": "心灵警探",
+   "source": "epic"
+  },
+  {
+   "en": "战舰世界",
+   "zh": "战舰世界",
    "source": "epic"
   },
   {
@@ -3047,6 +3032,11 @@
    "source": "epic"
   },
   {
+   "en": "波坦尼庄园",
+   "zh": "波坦尼庄园",
+   "source": "epic"
+  },
+  {
    "en": "深埋之星",
    "zh": "深埋之星",
    "source": "epic"
@@ -3082,8 +3072,18 @@
    "source": "epic"
   },
   {
+   "en": "荒野的召唤：垂钓者™",
+   "zh": "荒野的召唤：垂钓者™",
+   "source": "epic"
+  },
+  {
    "en": "虎视眈眈 (Out of Sight)",
    "zh": "虎视眈眈 (Out of Sight)",
+   "source": "epic"
+  },
+  {
+   "en": "赤痕·：夜之仪式",
+   "zh": "赤痕·：夜之仪式",
    "source": "epic"
   },
   {
@@ -3114,6 +3114,11 @@
   {
    "en": "黑暗侦探",
    "zh": "黑暗侦探",
+   "source": "epic"
+  },
+  {
+   "en": "龙腾世纪：审判年度版",
+   "zh": "龙腾世纪：审判年度版",
    "source": "epic"
   }
  ]
