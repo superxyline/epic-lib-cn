@@ -48,14 +48,28 @@ EGLv2 库界面显示的游戏名直接来自本地 catalog 缓存：
 - 库里混排的 Steam 外部源游戏（"XXX - Steam - 运行"）显示名归 Steam 管，不在本工具范围；
 - Epic/Steam 官方都没维护中文标题的游戏，依赖社区译名包或自行导入。
 
-## 开发
+## 开发与自行打包
+
+环境要求：**Python 3.9+**（python.org 安装包自带 tkinter，无需额外 GUI 依赖），打包工具 PyInstaller 由脚本自动安装。
+
+```bat
+:: Windows 一键构建（推荐）：自动装 PyInstaller → 打包 exe → 组装分发目录
+build.bat
+```
+
+构建产物为 `dist\EpicLibCN\`（含 `EpicLibCN.exe` 与 `data\`），整目录压缩即可分享。
+
+手动命令：
 
 ```bash
-# CLI
+# CLI（开发调试）
 python epic_lib_cn.py scan|map|apply|restore
 # GUI 打包
 python -m PyInstaller --onefile --noconsole --name EpicLibCN epic_lib_cn_gui.py
 ```
+
+> 注意：发布时务必把 `data\` 目录与 exe 放在一起（exe 运行时从自身目录读取内置译名包）；
+> `data\custom_map.json`、`data\original_titles.json` 是用户本机数据，不要随包分发。
 
 ## 隐私说明
 
