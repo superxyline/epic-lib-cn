@@ -140,7 +140,8 @@ class App:
         self.btn_apply = ttk.Button(btns, text="一键汉化", command=lambda: self.run(self.apply))
         self.btn_restore = ttk.Button(btns, text="还原原名", command=lambda: self.run(self.restore))
         self.btn_import = ttk.Button(btns, text="导入译名包", command=self.import_pack)
-        for b in (self.btn_scan, self.btn_online, self.btn_apply, self.btn_restore, self.btn_import):
+        self.btn_export = ttk.Button(btns, text="导出译名包", command=self.export_pack)
+        for b in (self.btn_scan, self.btn_online, self.btn_apply, self.btn_restore, self.btn_import, self.btn_export):
             b.pack(side="left", padx=3)
 
         search_bar = ttk.Frame(top)
@@ -414,6 +415,30 @@ class App:
                   ensure_ascii=False, indent=1, sort_keys=True)
         self.set_status(f"已导入 {n} 条到本机自定义映射", "#060")
         return ("scan",)
+
+    def export_pack(self):
+        """导出当前生效的译名为 JSON (与导入格式一致, 可直接分享给他人导入)。"""
+        if not self.rows:
+            messagebox.showinfo("EpicLibCN", "请先点击\"扫描库\"。")
+            return
+        p = filedialog.asksaveasfilename(
+            title="导出译名包",
+            defaultextension=".json",
+            initialfile="epic-lib-names.json",
+            filetypes=[("JSON", "*.json")])
+        if not p:
+            return
+        out = {}
+        originals = load_json(ORIGINAL_PATH, {}) or {}
+        for iid, cur, _new, _src in self.rows:
+            orig = (originals.get(iid) or {}).get("title") or cur
+            en = orig if not has_cn(orig) else cur  # Epic 官方中文条目无英文原名
+            key = norm_compat(en)
+            if key and has_cn(cur) and cur != en:
+                out[key] = cur
+        json.dump(out, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1, sort_keys=True)
+        self.set_status(f"已导出 {len(out)} 条译名 -> {p}", "#060")
+        messagebox.showinfo("EpicLibCN", f"已导出 {len(out)} 条译名。\n文件可直接用\"导入译名包\"分享给他人。")
 
 
 def has_cn(s):
