@@ -1,0 +1,20 @@
+# 用户本机数据 (含个人备份/自定义, 禁止提交)
+data/custom_map.json
+data/original_titles.json
+data/community_names.online.json
+data/*.log
+data/*.bak
+
+# 构建产物
+build/
+dist/
+dist-test/
+release/
+__pycache__/
+*.spec
+data/epic_prod_test.json
+data/page_test.html
+data/map_final.txt
+data/steam_chinese_checker.json
+data/*.html
+data/*_test.json

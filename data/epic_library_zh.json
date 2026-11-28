@@ -1,0 +1,3120 @@
+{
+ "meta": {
+  "generator": "EpicLibCN",
+  "repo": "https://github.com/superxyline/epic-lib-cn",
+  "generated_at": "2026-11-28",
+  "note": "Epic Games Launcher v2 (eglv2) 库游戏名汉化对照表。en=英文原名, zh=中文显示名, source=epic|steam|community|none。配合 epic_lib_cn_gui.py 使用。"
+ },
+ "games": [
+  {
+   "en": "20 Minutes Till Dawn",
+   "zh": "黎明前20分钟",
+   "source": "community"
+  },
+  {
+   "en": "2064: Read Only Memories",
+   "zh": "2064：只读记忆",
+   "source": "community"
+  },
+  {
+   "en": "20XX",
+   "zh": "20XX",
+   "source": "none"
+  },
+  {
+   "en": "3 out of 10, EP 1: \"Welcome To Shovelworks\"",
+   "zh": "3 out of 10, EP 1: \"Welcome To Shovelworks\"",
+   "source": "none"
+  },
+  {
+   "en": "3 out of 10: Season Two",
+   "zh": "3 out of 10: Season Two",
+   "source": "none"
+  },
+  {
+   "en": ">observer_",
+   "zh": "观察者",
+   "source": "community"
+  },
+  {
+   "en": "A Game Of Thrones: The Board Game Digital Edition",
+   "zh": "权力的游戏：桌游版",
+   "source": "community"
+  },
+  {
+   "en": "A Plague Tale: Innocence",
+   "zh": "瘟疫传说：无罪",
+   "source": "community"
+  },
+  {
+   "en": "A Short Hike",
+   "zh": "短途旅行",
+   "source": "community"
+  },
+  {
+   "en": "A Total War Saga: TROY",
+   "zh": "A Total War Saga: TROY",
+   "source": "none"
+  },
+  {
+   "en": "Absolute Drift",
+   "zh": "绝对漂移",
+   "source": "community"
+  },
+  {
+   "en": "ABZU",
+   "zh": "智慧之海",
+   "source": "community"
+  },
+  {
+   "en": "Adios",
+   "zh": "Adios",
+   "source": "none"
+  },
+  {
+   "en": "AER Memories of Old",
+   "zh": "AER Memories of Old",
+   "source": "none"
+  },
+  {
+   "en": "Aerial_Knight's Never Yield",
+   "zh": "Aerial_Knight's Never Yield",
+   "source": "none"
+  },
+  {
+   "en": "Alan Wake's American Nightmare",
+   "zh": "心灵杀手：美国噩梦",
+   "source": "community"
+  },
+  {
+   "en": "Alien: Isolation",
+   "zh": "异形：隔离",
+   "source": "community"
+  },
+  {
+   "en": "Alone With You",
+   "zh": "Alone With You",
+   "source": "none"
+  },
+  {
+   "en": "Amnesia:  The Dark Descent",
+   "zh": "失忆症：黑暗后裔",
+   "source": "community"
+  },
+  {
+   "en": "Amnesia: A Machine for Pigs",
+   "zh": "失忆症：猪的机器",
+   "source": "community"
+  },
+  {
+   "en": "Among the Sleep - Enhanced Edition",
+   "zh": "睡梦之中：增强版",
+   "source": "community"
+  },
+  {
+   "en": "Among Us",
+   "zh": "在我们之中",
+   "source": "community"
+  },
+  {
+   "en": "Anodyne 2: Return to Dust",
+   "zh": "镇痛2：归于尘土",
+   "source": "steam"
+  },
+  {
+   "en": "Ape Out",
+   "zh": "Ape Out",
+   "source": "none"
+  },
+  {
+   "en": "Arcadegeddon",
+   "zh": "Arcadegeddon",
+   "source": "none"
+  },
+  {
+   "en": "ARK: Survival Evolved",
+   "zh": "方舟：生存进化",
+   "source": "community"
+  },
+  {
+   "en": "Arranger: A Role-Puzzling Adventure",
+   "zh": "Arranger: A Role-Puzzling Adventure",
+   "source": "none"
+  },
+  {
+   "en": "Astral Ascent",
+   "zh": "Astral Ascent",
+   "source": "none"
+  },
+  {
+   "en": "Astrea Six Sided Oracles",
+   "zh": "Astrea Six Sided Oracles",
+   "source": "none"
+  },
+  {
+   "en": "Automachef",
+   "zh": "自动主厨",
+   "source": "community"
+  },
+  {
+   "en": "Aven Colony",
+   "zh": "艾文殖民地",
+   "source": "community"
+  },
+  {
+   "en": "Aztez",
+   "zh": "Aztez",
+   "source": "none"
+  },
+  {
+   "en": "Backpack Hero",
+   "zh": "Backpack Hero",
+   "source": "none"
+  },
+  {
+   "en": "Bad North Jotunn Edition",
+   "zh": "Bad North Jotunn Edition",
+   "source": "none"
+  },
+  {
+   "en": "Bakerloo Line",
+   "zh": "贝克卢线",
+   "source": "community"
+  },
+  {
+   "en": "Barony",
+   "zh": "Barony",
+   "source": "none"
+  },
+  {
+   "en": "Barony (Beta)",
+   "zh": "Barony (Beta)",
+   "source": "none"
+  },
+  {
+   "en": "Batman™ Arkham Asylum Game of the Year Edition",
+   "zh": "蝙蝠侠：阿卡姆疯人院 年度版",
+   "source": "community"
+  },
+  {
+   "en": "Batman™ Arkham City - Game of the Year Edition",
+   "zh": "蝙蝠侠：阿卡姆之城 年度版",
+   "source": "community"
+  },
+  {
+   "en": "Batman™ Arkham Knight",
+   "zh": "蝙蝠侠：阿卡姆骑士",
+   "source": "community"
+  },
+  {
+   "en": "Beacon Pines",
+   "zh": "Beacon Pines",
+   "source": "none"
+  },
+  {
+   "en": "Bear and Breakfast",
+   "zh": "熊与早餐",
+   "source": "community"
+  },
+  {
+   "en": "Behind the Frame: The Finest Scenery",
+   "zh": "Behind the Frame: The Finest Scenery",
+   "source": "none"
+  },
+  {
+   "en": "Beholder",
+   "zh": "Beholder",
+   "source": "none"
+  },
+  {
+   "en": "Beyond Blue",
+   "zh": "蔚蓝之外",
+   "source": "community"
+  },
+  {
+   "en": "BioShock 2 Remastered",
+   "zh": "生化奇兵2 重制版",
+   "source": "community"
+  },
+  {
+   "en": "BioShock Infinite: Complete Edition",
+   "zh": "生化奇兵：无限 完整版",
+   "source": "community"
+  },
+  {
+   "en": "BioShock Remastered",
+   "zh": "BioShock Remastered",
+   "source": "none"
+  },
+  {
+   "en": "Black Widow: Recharged",
+   "zh": "Black Widow: Recharged",
+   "source": "none"
+  },
+  {
+   "en": "Blair Witch",
+   "zh": "布莱尔女巫",
+   "source": "community"
+  },
+  {
+   "en": "Blazing Sails",
+   "zh": "Blazing Sails",
+   "source": "none"
+  },
+  {
+   "en": "Blood West",
+   "zh": "Blood West",
+   "source": "none"
+  },
+  {
+   "en": "Bloons TD 6",
+   "zh": "气球塔防6",
+   "source": "community"
+  },
+  {
+   "en": "Borderlands 2",
+   "zh": "无主之地2",
+   "source": "community"
+  },
+  {
+   "en": "Borderlands 3",
+   "zh": "无主之地3",
+   "source": "community"
+  },
+  {
+   "en": "Borderlands: The Pre-Sequel",
+   "zh": "无主之地：前传",
+   "source": "community"
+  },
+  {
+   "en": "Boxes: Lost Fragments",
+   "zh": "Boxes: Lost Fragments",
+   "source": "none"
+  },
+  {
+   "en": "Breathedge",
+   "zh": "Breathedge",
+   "source": "none"
+  },
+  {
+   "en": "Bridge Constructor: The Walking Dead",
+   "zh": "桥梁建筑师：行尸走肉",
+   "source": "community"
+  },
+  {
+   "en": "Brothers - A Tale of Two Sons",
+   "zh": "兄弟：双子传说",
+   "source": "community"
+  },
+  {
+   "en": "Bus Simulator 21 Next Stop",
+   "zh": "巴士模拟21：下一站",
+   "source": "community"
+  },
+  {
+   "en": "Calico",
+   "zh": "Calico",
+   "source": "none"
+  },
+  {
+   "en": "Call of the Sea",
+   "zh": "Call of the Sea",
+   "source": "none"
+  },
+  {
+   "en": "Car Mechanic Simulator 2018",
+   "zh": "汽车修理工模拟2018",
+   "source": "community"
+  },
+  {
+   "en": "Caravan SandWitch",
+   "zh": "Caravan SandWitch",
+   "source": "none"
+  },
+  {
+   "en": "Carcassonne",
+   "zh": "卡尔卡松",
+   "source": "community"
+  },
+  {
+   "en": "Cardpocalypse",
+   "zh": "Cardpocalypse",
+   "source": "none"
+  },
+  {
+   "en": "Cassette Beasts",
+   "zh": "Cassette Beasts",
+   "source": "none"
+  },
+  {
+   "en": "Cat Quest",
+   "zh": "Cat Quest",
+   "source": "none"
+  },
+  {
+   "en": "Cat Quest II",
+   "zh": "猫咪斗恶龙2",
+   "source": "community"
+  },
+  {
+   "en": "Cave Story+",
+   "zh": "洞窟物语+",
+   "source": "community"
+  },
+  {
+   "en": "Celeste",
+   "zh": "蔚蓝",
+   "source": "community"
+  },
+  {
+   "en": "Centipede Recharged",
+   "zh": "蜈蚣：重生",
+   "source": "community"
+  },
+  {
+   "en": "Chess Ultra",
+   "zh": "终极国际象棋",
+   "source": "community"
+  },
+  {
+   "en": "Chivalry 2",
+   "zh": "骑士精神2",
+   "source": "community"
+  },
+  {
+   "en": "Chivalry 2 - Public Testing",
+   "zh": "Chivalry 2 - Public Testing",
+   "source": "none"
+  },
+  {
+   "en": "Circus Electrique",
+   "zh": "电光马戏团",
+   "source": "community"
+  },
+  {
+   "en": "Cities Skylines",
+   "zh": "Cities Skylines",
+   "source": "none"
+  },
+  {
+   "en": "City of Brass",
+   "zh": "黄铜之城",
+   "source": "community"
+  },
+  {
+   "en": "Civilization VI : Australia Civilization & Scenario Pack",
+   "zh": "文明VI：澳大利亚文明与场景包",
+   "source": "community"
+  },
+  {
+   "en": "Civilization VI : Aztec DLC",
+   "zh": "文明VI：阿兹特克DLC",
+   "source": "community"
+  },
+  {
+   "en": "Civilization VI : Gathering Storm",
+   "zh": "文明VI：风云变幻",
+   "source": "community"
+  },
+  {
+   "en": "Civilization VI : Khmer and Indonesia Civilization & Scenario Pack",
+   "zh": "Civilization VI : Khmer and Indonesia Civilization & Scenario Pack",
+   "source": "none"
+  },
+  {
+   "en": "Civilization VI : Nubia Civilization & Scenario Pack",
+   "zh": "文明VI：努比亚文明与场景包",
+   "source": "community"
+  },
+  {
+   "en": "Civilization VI : Persia and Macedon Civilization & Scenario Pack",
+   "zh": "文明VI：波斯与马其顿文明与场景包",
+   "source": "community"
+  },
+  {
+   "en": "Civilization VI : Poland Civilization & Scenario Pack",
+   "zh": "文明VI：波兰文明与场景包",
+   "source": "community"
+  },
+  {
+   "en": "Civilization VI : Rise and Fall",
+   "zh": "文明VI：迭起兴衰",
+   "source": "community"
+  },
+  {
+   "en": "Civilization VI : Vikings Scenario Pack",
+   "zh": "文明VI：维京场景包",
+   "source": "community"
+  },
+  {
+   "en": "Clone Drone in the Danger Zone",
+   "zh": "危险区域的克隆无人机",
+   "source": "community"
+  },
+  {
+   "en": "Close to the Sun",
+   "zh": "靠近太阳",
+   "source": "community"
+  },
+  {
+   "en": "Commander Lilith DLC",
+   "zh": "Commander Lilith DLC",
+   "source": "none"
+  },
+  {
+   "en": "Conarium",
+   "zh": "Conarium",
+   "source": "none"
+  },
+  {
+   "en": "Contractor: The Clean Up Part II",
+   "zh": "Contractor: The Clean Up Part II",
+   "source": "none"
+  },
+  {
+   "en": "Control",
+   "zh": "控制",
+   "source": "community"
+  },
+  {
+   "en": "Costume Quest",
+   "zh": "Costume Quest",
+   "source": "none"
+  },
+  {
+   "en": "Costume Quest 2",
+   "zh": "Costume Quest 2",
+   "source": "none"
+  },
+  {
+   "en": "Cozy Grove",
+   "zh": "舒心林",
+   "source": "community"
+  },
+  {
+   "en": "Crashlands",
+   "zh": "Crashlands",
+   "source": "none"
+  },
+  {
+   "en": "Creature in the Well",
+   "zh": "Creature in the Well",
+   "source": "none"
+  },
+  {
+   "en": "Cris Tales",
+   "zh": "水晶传说 Cris Tales",
+   "source": "steam"
+  },
+  {
+   "en": "Crying Suns",
+   "zh": "哭泣的太阳",
+   "source": "community"
+  },
+  {
+   "en": "DAEMON X MACHINA",
+   "zh": "机甲战魔",
+   "source": "community"
+  },
+  {
+   "en": "Dakar Desert Rally",
+   "zh": "达喀尔沙漠拉力赛",
+   "source": "community"
+  },
+  {
+   "en": "Dandara: Trials of Fear Edition",
+   "zh": "丹达拉：恐惧审判版",
+   "source": "community"
+  },
+  {
+   "en": "Dark Deity",
+   "zh": "黑暗神祇",
+   "source": "community"
+  },
+  {
+   "en": "Darkest Dungeon®",
+   "zh": "暗黑地牢 Darkest Dungeon",
+   "source": "steam"
+  },
+  {
+   "en": "Darkest Dungeon®: The Musketeer",
+   "zh": "暗黑地牢：火枪手",
+   "source": "community"
+  },
+  {
+   "en": "Darksiders II Deathinitive Edition",
+   "zh": "暗黑血统2：死亡终极版",
+   "source": "community"
+  },
+  {
+   "en": "Darksiders Warmastered Edition",
+   "zh": "暗黑血统：暖制版",
+   "source": "community"
+  },
+  {
+   "en": "DARQ",
+   "zh": "DARQ",
+   "source": "none"
+  },
+  {
+   "en": "Dead Cells",
+   "zh": "死亡细胞",
+   "source": "community"
+  },
+  {
+   "en": "Dead Island 2",
+   "zh": "死亡岛2",
+   "source": "community"
+  },
+  {
+   "en": "Deadtime Defenders",
+   "zh": "Deadtime Defenders",
+   "source": "none"
+  },
+  {
+   "en": "Death Coming",
+   "zh": "死神来了",
+   "source": "community"
+  },
+  {
+   "en": "Death Stranding",
+   "zh": "死亡搁浅",
+   "source": "community"
+  },
+  {
+   "en": "Death Stranding Content",
+   "zh": "Death Stranding Content",
+   "source": "none"
+  },
+  {
+   "en": "DEATH STRANDING DIGITAL SOUNDTRACK",
+   "zh": "DEATH STRANDING DIGITAL SOUNDTRACK",
+   "source": "none"
+  },
+  {
+   "en": "Death's Gambit - Afterlife",
+   "zh": "亡灵诡计：来世",
+   "source": "community"
+  },
+  {
+   "en": "DEATHLOOP",
+   "zh": "死亡循环",
+   "source": "community"
+  },
+  {
+   "en": "Deceive Inc",
+   "zh": "Deceive Inc",
+   "source": "none"
+  },
+  {
+   "en": "Defense Grid: The Awakening",
+   "zh": "防御阵型：觉醒",
+   "source": "community"
+  },
+  {
+   "en": "Definitely Not Fried Chicken",
+   "zh": "绝对不是炸鸡",
+   "source": "community"
+  },
+  {
+   "en": "Deliver Us Mars",
+   "zh": "火星孤征",
+   "source": "steam"
+  },
+  {
+   "en": "Destiny 2",
+   "zh": "命运2",
+   "source": "community"
+  },
+  {
+   "en": "Deus Ex - Mankind Divided",
+   "zh": "杀出重围：人类分裂",
+   "source": "community"
+  },
+  {
+   "en": "Dishonored - Definitive Edition",
+   "zh": "耻辱：终极版",
+   "source": "community"
+  },
+  {
+   "en": "Dishonored®: Death of the Outsider™",
+   "zh": "耻辱：界外魔之死",
+   "source": "community"
+  },
+  {
+   "en": "Divine Knockout",
+   "zh": "Divine Knockout",
+   "source": "none"
+  },
+  {
+   "en": "Doki Doki Literature Club Plus!",
+   "zh": "心跳文学部 Plus!",
+   "source": "community"
+  },
+  {
+   "en": "DOOM 64",
+   "zh": "毁灭战士64",
+   "source": "community"
+  },
+  {
+   "en": "Drawful 2",
+   "zh": "画画接龙2",
+   "source": "community"
+  },
+  {
+   "en": "DREDGE",
+   "zh": "DREDGE",
+   "source": "none"
+  },
+  {
+   "en": "Dungeons 3",
+   "zh": "地下城3",
+   "source": "community"
+  },
+  {
+   "en": "Duskers",
+   "zh": "Duskers",
+   "source": "none"
+  },
+  {
+   "en": "Dying Light Enhanced Edition",
+   "zh": "消逝的光芒：增强版",
+   "source": "community"
+  },
+  {
+   "en": "Dying Light The Bozak",
+   "zh": "消逝的光芒：波扎克",
+   "source": "community"
+  },
+  {
+   "en": "Dying Light The Following",
+   "zh": "消逝的光芒：信徒",
+   "source": "community"
+  },
+  {
+   "en": "EARTHLOCK",
+   "zh": "EARTHLOCK",
+   "source": "none"
+  },
+  {
+   "en": "Echo Generation: Midnight Edition",
+   "zh": "回声世代：午夜版",
+   "source": "community"
+  },
+  {
+   "en": "Electrician Simulator",
+   "zh": "电工模拟器",
+   "source": "steam"
+  },
+  {
+   "en": "Elite Dangerous",
+   "zh": "精英：危机四伏",
+   "source": "community"
+  },
+  {
+   "en": "Empyrion - Galactic Survival",
+   "zh": "帝国霸业：银河生存",
+   "source": "community"
+  },
+  {
+   "en": "Encased",
+   "zh": "Encased",
+   "source": "none"
+  },
+  {
+   "en": "Enter the Gungeon",
+   "zh": "挺进地牢",
+   "source": "steam"
+  },
+  {
+   "en": "Epistory - Typing Chronicles",
+   "zh": "纸上冒险：打字编年史",
+   "source": "community"
+  },
+  {
+   "en": "Escape Academy",
+   "zh": "逃脱学院",
+   "source": "community"
+  },
+  {
+   "en": "Eternights",
+   "zh": "永恒之夜",
+   "source": "community"
+  },
+  {
+   "en": "Europa Universalis IV",
+   "zh": "欧陆风云4",
+   "source": "community"
+  },
+  {
+   "en": "Europa Universalis IV: Common Sense Expansion Pack",
+   "zh": "欧陆风云4：常识扩展包",
+   "source": "community"
+  },
+  {
+   "en": "Everything",
+   "zh": "万物",
+   "source": "community"
+  },
+  {
+   "en": "Evil Dead The Game",
+   "zh": "鬼玩人：游戏版",
+   "source": "community"
+  },
+  {
+   "en": "Eximius: Seize the Frontline",
+   "zh": "Eximius: Seize the Frontline",
+   "source": "none"
+  },
+  {
+   "en": "F.I.S.T.: Forged In Shadow Torch",
+   "zh": "暗影火炬城",
+   "source": "steam"
+  },
+  {
+   "en": "F1®车队经理2024",
+   "zh": "F1®车队经理2024",
+   "source": "epic"
+  },
+  {
+   "en": "Faeria",
+   "zh": "菲里亚",
+   "source": "community"
+  },
+  {
+   "en": "Fallout 2: A Post Nuclear Role Playing Game",
+   "zh": "辐射2",
+   "source": "community"
+  },
+  {
+   "en": "Fallout 3: Game of the Year Edition",
+   "zh": "辐射3 年度版",
+   "source": "community"
+  },
+  {
+   "en": "Fallout New Vegas: Courier's Stash",
+   "zh": "辐射新维加斯：信使的行囊",
+   "source": "community"
+  },
+  {
+   "en": "Fallout New Vegas®: Dead Money",
+   "zh": "辐射新维加斯：死钱",
+   "source": "community"
+  },
+  {
+   "en": "Fallout New Vegas®: Gun Runners’ Arsenal™",
+   "zh": "辐射新维加斯：枪械商军火库",
+   "source": "community"
+  },
+  {
+   "en": "Fallout New Vegas®: Honest Hearts",
+   "zh": "辐射新维加斯：诚实的心",
+   "source": "community"
+  },
+  {
+   "en": "Fallout New Vegas®: Lonesome Road™",
+   "zh": "辐射新维加斯：孤独之路",
+   "source": "community"
+  },
+  {
+   "en": "Fallout New Vegas®: Old World Blues",
+   "zh": "辐射新维加斯：旧世界蓝调",
+   "source": "community"
+  },
+  {
+   "en": "Fallout Tactics: Brotherhood of Steel",
+   "zh": "辐射战略版：钢铁兄弟会",
+   "source": "community"
+  },
+  {
+   "en": "Fallout: A Post Nuclear Role Playing Game",
+   "zh": "辐射",
+   "source": "community"
+  },
+  {
+   "en": "Fallout: New Vegas",
+   "zh": "辐射：新维加斯",
+   "source": "community"
+  },
+  {
+   "en": "Farming Simulator 19",
+   "zh": "模拟农场19",
+   "source": "community"
+  },
+  {
+   "en": "Farming Simulator 22",
+   "zh": "模拟农场22",
+   "source": "community"
+  },
+  {
+   "en": "Faster Than Light",
+   "zh": "超越光速",
+   "source": "community"
+  },
+  {
+   "en": "Fear the Spotlight",
+   "zh": "聚光灯下的恐惧",
+   "source": "community"
+  },
+  {
+   "en": "Felix The Reaper",
+   "zh": "死神菲利克斯",
+   "source": "community"
+  },
+  {
+   "en": "Figment",
+   "zh": "虚构世界",
+   "source": "community"
+  },
+  {
+   "en": "First Class Trouble",
+   "zh": "头等舱危机",
+   "source": "community"
+  },
+  {
+   "en": "Five Nights at Freddy's: Into the Pit",
+   "zh": "玩具熊的五夜后宫：陷入深渊",
+   "source": "community"
+  },
+  {
+   "en": "Football Manager 2020",
+   "zh": "足球经理2020",
+   "source": "community"
+  },
+  {
+   "en": "For The King",
+   "zh": "为了吾王 / For The King",
+   "source": "steam"
+  },
+  {
+   "en": "Fort Triumph",
+   "zh": "堡垒凯旋",
+   "source": "community"
+  },
+  {
+   "en": "Freshly Frosted",
+   "zh": "Freshly Frosted",
+   "source": "none"
+  },
+  {
+   "en": "Frostpunk",
+   "zh": "冰汽时代",
+   "source": "steam"
+  },
+  {
+   "en": "Galactic Civilizations III",
+   "zh": "银河文明3",
+   "source": "community"
+  },
+  {
+   "en": "Galactic Civilizations III (Test branch)",
+   "zh": "Galactic Civilizations III (Test branch)",
+   "source": "none"
+  },
+  {
+   "en": "Gamedec - Definitive Edition",
+   "zh": "游戏侦探：终极版",
+   "source": "community"
+  },
+  {
+   "en": "Garden Story",
+   "zh": "花园物语",
+   "source": "community"
+  },
+  {
+   "en": "Geneforge 1: Mutagen",
+   "zh": "Geneforge 1: Mutagen",
+   "source": "none"
+  },
+  {
+   "en": "Ghostbusters Remastered",
+   "zh": "捉鬼敢死队：重制版",
+   "source": "community"
+  },
+  {
+   "en": "Ghostrunner",
+   "zh": "Ghostrunner - 幽灵行者",
+   "source": "steam"
+  },
+  {
+   "en": "Ghostwire Tokyo",
+   "zh": "幽灵线：东京",
+   "source": "community"
+  },
+  {
+   "en": "GigaBash",
+   "zh": "巨击大乱斗",
+   "source": "steam"
+  },
+  {
+   "en": "Gigapocalypse",
+   "zh": "巨兽浩劫",
+   "source": "steam"
+  },
+  {
+   "en": "Gloomhaven",
+   "zh": "幽港迷城",
+   "source": "community"
+  },
+  {
+   "en": "Glove Skin",
+   "zh": "Glove Skin",
+   "source": "none"
+  },
+  {
+   "en": "GNOG",
+   "zh": "GNOG",
+   "source": "none"
+  },
+  {
+   "en": "God's Trigger",
+   "zh": "神之扳机",
+   "source": "community"
+  },
+  {
+   "en": "Godfall",
+   "zh": "神陨",
+   "source": "community"
+  },
+  {
+   "en": "Gods Will Fall",
+   "zh": "诸神将陨落",
+   "source": "community"
+  },
+  {
+   "en": "Golden Light",
+   "zh": "金色的光芒",
+   "source": "steam"
+  },
+  {
+   "en": "Gone Home",
+   "zh": "归家",
+   "source": "community"
+  },
+  {
+   "en": "GoNNER",
+   "zh": "GoNNER",
+   "source": "none"
+  },
+  {
+   "en": "Grand Theft Auto V",
+   "zh": "侠盗猎车手5",
+   "source": "community"
+  },
+  {
+   "en": "Grand Theft Auto V Enhanced",
+   "zh": "Grand Theft Auto V Enhanced",
+   "source": "none"
+  },
+  {
+   "en": "GRIME",
+   "zh": "尘埃异变",
+   "source": "community"
+  },
+  {
+   "en": "Guild of Dungeoneering",
+   "zh": "地下城公会",
+   "source": "community"
+  },
+  {
+   "en": "Halcyon 6",
+   "zh": "Halcyon 6",
+   "source": "none"
+  },
+  {
+   "en": "Hand of Fate 2",
+   "zh": "命运之手2",
+   "source": "community"
+  },
+  {
+   "en": "Happy Game",
+   "zh": "快乐游戏",
+   "source": "community"
+  },
+  {
+   "en": "Havendock",
+   "zh": "Havendock",
+   "source": "none"
+  },
+  {
+   "en": "HD Texture Pack",
+   "zh": "HD Texture Pack",
+   "source": "none"
+  },
+  {
+   "en": "HD Voice Pack - English",
+   "zh": "高清语音包（英语）",
+   "source": "community"
+  },
+  {
+   "en": "HD Wallpaper",
+   "zh": "HD Wallpaper",
+   "source": "none"
+  },
+  {
+   "en": "Hell is other demons",
+   "zh": "Hell is other demons",
+   "source": "none"
+  },
+  {
+   "en": "Hell is Others",
+   "zh": "Hell is Others",
+   "source": "none"
+  },
+  {
+   "en": "Hell Let Loose",
+   "zh": "人间地狱",
+   "source": "community"
+  },
+  {
+   "en": "Hello Neighbor",
+   "zh": "你好邻居",
+   "source": "community"
+  },
+  {
+   "en": "Hidden Folks",
+   "zh": "隐藏的人",
+   "source": "community"
+  },
+  {
+   "en": "HITMAN",
+   "zh": "HITMAN",
+   "source": "none"
+  },
+  {
+   "en": "Hob",
+   "zh": "Hob",
+   "source": "none"
+  },
+  {
+   "en": "Home - A Unique Horror Adventure",
+   "zh": "Home - A Unique Horror Adventure",
+   "source": "none"
+  },
+  {
+   "en": "Homeworld Remastered Collection",
+   "zh": "家园：重制版合集",
+   "source": "community"
+  },
+  {
+   "en": "Homeworld: Deserts of Kharak",
+   "zh": "家园：卡拉克沙漠",
+   "source": "community"
+  },
+  {
+   "en": "Hood Outlaws and Legends",
+   "zh": "绿林侠盗：亡命之徒与传奇",
+   "source": "community"
+  },
+  {
+   "en": "Horace",
+   "zh": "Horace",
+   "source": "none"
+  },
+  {
+   "en": "Horizon Chase Turbo",
+   "zh": "追逐地平线：涡轮版",
+   "source": "community"
+  },
+  {
+   "en": "HOT WHEELS UNLEASHED™",
+   "zh": "HOT WHEELS UNLEASHED™",
+   "source": "none"
+  },
+  {
+   "en": "Hue",
+   "zh": "Hue",
+   "source": "none"
+  },
+  {
+   "en": "Human Resource Machine",
+   "zh": "人力资源机器",
+   "source": "community"
+  },
+  {
+   "en": "HUMANKIND™",
+   "zh": "人类",
+   "source": "community"
+  },
+  {
+   "en": "Hundred Days - Winemaking Simulator",
+   "zh": "百日酿造",
+   "source": "community"
+  },
+  {
+   "en": "Hyper Echelon",
+   "zh": "Hyper Echelon",
+   "source": "none"
+  },
+  {
+   "en": "Hyper Light Drifter",
+   "zh": "光明旅者",
+   "source": "community"
+  },
+  {
+   "en": "I Have No Mouth, and I Must Scream",
+   "zh": "无声狂啸",
+   "source": "community"
+  },
+  {
+   "en": "In Sound Mind",
+   "zh": "清醒梦魇",
+   "source": "community"
+  },
+  {
+   "en": "INDUSTRIA",
+   "zh": "INDUSTRIA",
+   "source": "none"
+  },
+  {
+   "en": "Infinifactory",
+   "zh": "无限工厂",
+   "source": "community"
+  },
+  {
+   "en": "InnerSpace",
+   "zh": "InnerSpace",
+   "source": "none"
+  },
+  {
+   "en": "Into The Breach",
+   "zh": "陷阵之志",
+   "source": "community"
+  },
+  {
+   "en": "Invincible Presents: Atom Eve",
+   "zh": "Invincible Presents: Atom Eve",
+   "source": "none"
+  },
+  {
+   "en": "Iratus",
+   "zh": "伊拉图斯：死灵之主",
+   "source": "community"
+  },
+  {
+   "en": "Ironcast",
+   "zh": "Ironcast",
+   "source": "none"
+  },
+  {
+   "en": "Islets",
+   "zh": "Islets",
+   "source": "none"
+  },
+  {
+   "en": "Isonzo",
+   "zh": "伊松佐河",
+   "source": "steam"
+  },
+  {
+   "en": "Jitsu Squad",
+   "zh": "Jitsu Squad",
+   "source": "none"
+  },
+  {
+   "en": "Jorel’s Brother and The Most Important Game of the Galaxy",
+   "zh": "Jorel’s Brother and The Most Important Game of the Galaxy",
+   "source": "none"
+  },
+  {
+   "en": "Jotun Valhalla Edition",
+   "zh": "约顿：瓦尔哈拉版",
+   "source": "community"
+  },
+  {
+   "en": "Jurassic World Evolution",
+   "zh": "侏罗纪世界：进化",
+   "source": "steam"
+  },
+  {
+   "en": "Jurassic World Evolution 2",
+   "zh": "侏罗纪世界：进化2",
+   "source": "community"
+  },
+  {
+   "en": "Just Cause 4",
+   "zh": "正当防卫4",
+   "source": "community"
+  },
+  {
+   "en": "Just Die Already",
+   "zh": "模拟老大爷",
+   "source": "steam"
+  },
+  {
+   "en": "Kamaeru",
+   "zh": "Kamaeru",
+   "source": "none"
+  },
+  {
+   "en": "Kao the Kangaroo",
+   "zh": "袋鼠闯天关",
+   "source": "steam"
+  },
+  {
+   "en": "Kerbal Space Program",
+   "zh": "坎巴拉太空计划",
+   "source": "community"
+  },
+  {
+   "en": "Keylocker | Turn Based Cyberpunk Action",
+   "zh": "Keylocker | Turn Based Cyberpunk Action",
+   "source": "none"
+  },
+  {
+   "en": "KID A MNESIA EXHIBITION",
+   "zh": "KID A MNESIA EXHIBITION",
+   "source": "none"
+  },
+  {
+   "en": "KILL KNIGHT",
+   "zh": "射戮骑士",
+   "source": "steam"
+  },
+  {
+   "en": "Killing Floor 2",
+   "zh": "杀戮空间2",
+   "source": "community"
+  },
+  {
+   "en": "KillingFloor2Beta",
+   "zh": "KillingFloor2Beta",
+   "source": "none"
+  },
+  {
+   "en": "Kingdom Come Deliverance",
+   "zh": "天国拯救",
+   "source": "community"
+  },
+  {
+   "en": "Kingdom New Lands",
+   "zh": "王国：新大陆",
+   "source": "community"
+  },
+  {
+   "en": "Layers of Fear",
+   "zh": "层层恐惧",
+   "source": "community"
+  },
+  {
+   "en": "Layers of Fear 2",
+   "zh": "层层恐惧2",
+   "source": "community"
+  },
+  {
+   "en": "Legion TD 2",
+   "zh": "Legion TD 2",
+   "source": "none"
+  },
+  {
+   "en": "LEGO® Batman™ 2 DC Super Heroes",
+   "zh": "乐高蝙蝠侠2 DC超级英雄",
+   "source": "community"
+  },
+  {
+   "en": "LEGO® Batman™ 3 Beyond Gotham",
+   "zh": "乐高蝙蝠侠3 飞跃哥谭市",
+   "source": "community"
+  },
+  {
+   "en": "LEGO® Batman™ The Videogame",
+   "zh": "乐高蝙蝠侠",
+   "source": "community"
+  },
+  {
+   "en": "LEGO® Builder's Journey",
+   "zh": "乐高建造者之旅",
+   "source": "community"
+  },
+  {
+   "en": "LEGO® Star Wars™: Classic Obi-Wan",
+   "zh": "LEGO® Star Wars™: Classic Obi-Wan",
+   "source": "none"
+  },
+  {
+   "en": "LEGO® Star Wars™: The Skywalker Saga",
+   "zh": "乐高星球大战：天行者传奇",
+   "source": "community"
+  },
+  {
+   "en": "Lifeless Planet: Premier Edition",
+   "zh": "死寂星球：高级版",
+   "source": "community"
+  },
+  {
+   "en": "Limbo",
+   "zh": "地狱边境",
+   "source": "community"
+  },
+  {
+   "en": "LISA: The Joyful - Definitive Edition",
+   "zh": "丽莎：欢乐 终极版",
+   "source": "community"
+  },
+  {
+   "en": "LISA: The Painful - Definitive Edition",
+   "zh": "丽莎：痛苦 终极版",
+   "source": "community"
+  },
+  {
+   "en": "Little Inferno",
+   "zh": "小小炼狱",
+   "source": "steam"
+  },
+  {
+   "en": "Loop Hero",
+   "zh": "循环勇士",
+   "source": "steam"
+  },
+  {
+   "en": "LOVE",
+   "zh": "LOVE",
+   "source": "none"
+  },
+  {
+   "en": "Luftrausers",
+   "zh": "Luftrausers",
+   "source": "none"
+  },
+  {
+   "en": "LumbearJack",
+   "zh": "LumbearJack",
+   "source": "none"
+  },
+  {
+   "en": "Luto",
+   "zh": "Luto",
+   "source": "none"
+  },
+  {
+   "en": "Mages of Mystralia",
+   "zh": "Mages of Mystralia",
+   "source": "none"
+  },
+  {
+   "en": "Maneater",
+   "zh": "食人鲨",
+   "source": "community"
+  },
+  {
+   "en": "Map Pack",
+   "zh": "地图包",
+   "source": "community"
+  },
+  {
+   "en": "Mark of the Deep",
+   "zh": "深渊之印",
+   "source": "steam"
+  },
+  {
+   "en": "Marvel's Guardians of the Galaxy",
+   "zh": "漫威银河护卫队",
+   "source": "community"
+  },
+  {
+   "en": "Marvel's Guardians of the Galaxy: Social-Lord Outfit",
+   "zh": "Marvel's Guardians of the Galaxy: Social-Lord Outfit",
+   "source": "none"
+  },
+  {
+   "en": "Marvel's Midnight Suns",
+   "zh": "漫威暗夜之子",
+   "source": "steam"
+  },
+  {
+   "en": "Melvor Idle 梅尔沃放置",
+   "zh": "Melvor Idle 梅尔沃放置",
+   "source": "epic"
+  },
+  {
+   "en": "Metro 2033 Redux",
+   "zh": "地铁2033：归来",
+   "source": "community"
+  },
+  {
+   "en": "Metro Last Light Redux",
+   "zh": "地铁：最后的曙光 归来",
+   "source": "community"
+  },
+  {
+   "en": "Midnight Ghost Hunt",
+   "zh": "午夜猎魂",
+   "source": "steam"
+  },
+  {
+   "en": "Mighty Fight Federation",
+   "zh": "Mighty Fight Federation",
+   "source": "none"
+  },
+  {
+   "en": "Minit",
+   "zh": "Minit",
+   "source": "none"
+  },
+  {
+   "en": "Model Builder: Aether DLC",
+   "zh": "Model Builder: Aether DLC",
+   "source": "none"
+  },
+  {
+   "en": "Model Builder: Alaskan Road Truckers DLC",
+   "zh": "Model Builder: Alaskan Road Truckers DLC",
+   "source": "none"
+  },
+  {
+   "en": "Model Builder: Cars Pack DLC",
+   "zh": "Model Builder: Cars Pack DLC",
+   "source": "none"
+  },
+  {
+   "en": "Model Builder: Complete Edition",
+   "zh": "模型建造者：完整版",
+   "source": "community"
+  },
+  {
+   "en": "Model Builder: Expansion Pack no.1",
+   "zh": "Model Builder: Expansion Pack no.1",
+   "source": "none"
+  },
+  {
+   "en": "Model Builder: Frostpunk DLC",
+   "zh": "Model Builder: Frostpunk DLC",
+   "source": "none"
+  },
+  {
+   "en": "Model Builder: Into The Stars DLC",
+   "zh": "Model Builder: Into The Stars DLC",
+   "source": "none"
+  },
+  {
+   "en": "Model Builder: Military Pack DLC",
+   "zh": "Model Builder: Military Pack DLC",
+   "source": "none"
+  },
+  {
+   "en": "Model Builder: The Invincible Helmet",
+   "zh": "Model Builder: The Invincible Helmet",
+   "source": "none"
+  },
+  {
+   "en": "Model Builder: Titan-Forge DLC no.1",
+   "zh": "Model Builder: Titan-Forge DLC no.1",
+   "source": "none"
+  },
+  {
+   "en": "Model Builder: Titan-Forge DLC no.2",
+   "zh": "Model Builder: Titan-Forge DLC no.2",
+   "source": "none"
+  },
+  {
+   "en": "Moonlighter",
+   "zh": "夜勤人",
+   "source": "community"
+  },
+  {
+   "en": "MORDHAU",
+   "zh": "MORDHAU",
+   "source": "none"
+  },
+  {
+   "en": "Mortal Shell",
+   "zh": "致命躯壳",
+   "source": "community"
+  },
+  {
+   "en": "Mortal Shell Tech Beta",
+   "zh": "Mortal Shell Tech Beta",
+   "source": "none"
+  },
+  {
+   "en": "Mothergunship",
+   "zh": "Mothergunship",
+   "source": "none"
+  },
+  {
+   "en": "Moving Out",
+   "zh": "胡闹搬家",
+   "source": "community"
+  },
+  {
+   "en": "MudRunner",
+   "zh": "泥泞奔驰",
+   "source": "community"
+  },
+  {
+   "en": "Murder by Numbers",
+   "zh": "Murder by Numbers",
+   "source": "none"
+  },
+  {
+   "en": "Mutant Year Zero Road to Eden",
+   "zh": "突变元年：伊甸之路",
+   "source": "community"
+  },
+  {
+   "en": "My Night Job",
+   "zh": "My Night Job",
+   "source": "none"
+  },
+  {
+   "en": "My Time at Portia",
+   "zh": "波西亚时光",
+   "source": "steam"
+  },
+  {
+   "en": "NBA 2K21",
+   "zh": "NBA 2K21",
+   "source": "none"
+  },
+  {
+   "en": "Neon Abyss",
+   "zh": "霓虹深渊",
+   "source": "steam"
+  },
+  {
+   "en": "Never Alone (Kisima Ingitchuna)",
+   "zh": "永不孤单",
+   "source": "community"
+  },
+  {
+   "en": "Night in the Woods",
+   "zh": "林中之夜",
+   "source": "community"
+  },
+  {
+   "en": "Nightingale",
+   "zh": "夜莺传说",
+   "source": "steam"
+  },
+  {
+   "en": "Nightingale - Legacy Mode",
+   "zh": "Nightingale - Legacy Mode",
+   "source": "none"
+  },
+  {
+   "en": "Nioh: The Complete Edition",
+   "zh": "仁王：完全版",
+   "source": "community"
+  },
+  {
+   "en": "Nobody Wants to Die",
+   "zh": "无人想死",
+   "source": "community"
+  },
+  {
+   "en": "Nova Lands",
+   "zh": "新星大陆",
+   "source": "community"
+  },
+  {
+   "en": "Nuclear Throne",
+   "zh": "核王座",
+   "source": "community"
+  },
+  {
+   "en": "Obduction",
+   "zh": "Obduction",
+   "source": "none"
+  },
+  {
+   "en": "Oddsparks: An Automation Adventure",
+   "zh": "火花奇遇记：自动化冒险",
+   "source": "steam"
+  },
+  {
+   "en": "Oddworld: New 'n' Tasty",
+   "zh": "奇异世界：新鲜可口",
+   "source": "community"
+  },
+  {
+   "en": "Offworld Trading Company",
+   "zh": "外星贸易公司",
+   "source": "community"
+  },
+  {
+   "en": "Orcs Must Die! 3",
+   "zh": "兽人必须死3",
+   "source": "community"
+  },
+  {
+   "en": "Orwell: Keeping an Eye on You",
+   "zh": "奥威尔：注视着你",
+   "source": "community"
+  },
+  {
+   "en": "OTXO",
+   "zh": "孤狼 OTXO",
+   "source": "steam"
+  },
+  {
+   "en": "Out of Line",
+   "zh": "边界之外",
+   "source": "steam"
+  },
+  {
+   "en": "Outliver: Tribulation",
+   "zh": "Outliver: Tribulation",
+   "source": "none"
+  },
+  {
+   "en": "Overcooked",
+   "zh": "胡闹厨房",
+   "source": "community"
+  },
+  {
+   "en": "Overcooked! 2",
+   "zh": "胡闹厨房2",
+   "source": "community"
+  },
+  {
+   "en": "Paradigm",
+   "zh": "Paradigm",
+   "source": "none"
+  },
+  {
+   "en": "Paradise Killer",
+   "zh": "天堂岛杀手",
+   "source": "steam"
+  },
+  {
+   "en": "Pathfinder Kingmaker - Enhanced Plus Edition",
+   "zh": "开拓者：拥王者 增强版",
+   "source": "community"
+  },
+  {
+   "en": "Pathway",
+   "zh": "Pathway",
+   "source": "none"
+  },
+  {
+   "en": "PC Building Simulator",
+   "zh": "装机模拟器",
+   "source": "community"
+  },
+  {
+   "en": "Pikuniku",
+   "zh": "野餐大冒险",
+   "source": "community"
+  },
+  {
+   "en": "Pillars of Eternity - Definitive Edition",
+   "zh": "永恒之柱：终极版",
+   "source": "community"
+  },
+  {
+   "en": "Pillars of Eternity - Definitive Edition Pack",
+   "zh": "永恒之柱：终极版包",
+   "source": "community"
+  },
+  {
+   "en": "Pine",
+   "zh": "Pine",
+   "source": "none"
+  },
+  {
+   "en": "Poker Club",
+   "zh": "Poker Club",
+   "source": "none"
+  },
+  {
+   "en": "PREY",
+   "zh": "掠食",
+   "source": "community"
+  },
+  {
+   "en": "Prison Architect",
+   "zh": "监狱建筑师",
+   "source": "community"
+  },
+  {
+   "en": "Project Winter",
+   "zh": "冬日计划",
+   "source": "community"
+  },
+  {
+   "en": "Prop Sumo",
+   "zh": "Prop Sumo",
+   "source": "none"
+  },
+  {
+   "en": "Puzzle Pack 1",
+   "zh": "谜题包1",
+   "source": "community"
+  },
+  {
+   "en": "Puzzle Pack 2",
+   "zh": "谜题包2",
+   "source": "community"
+  },
+  {
+   "en": "Q.U.B.E. 10th Anniversary",
+   "zh": "Q.U.B.E. 10th Anniversary",
+   "source": "none"
+  },
+  {
+   "en": "Q.U.B.E. 2",
+   "zh": "Q.U.B.E. 2",
+   "source": "none"
+  },
+  {
+   "en": "Q.U.B.E. 2 Soundtrack",
+   "zh": "Q.U.B.E. 2 Soundtrack",
+   "source": "none"
+  },
+  {
+   "en": "RAGE 2",
+   "zh": "狂怒2",
+   "source": "community"
+  },
+  {
+   "en": "Railway Empire",
+   "zh": "铁路帝国",
+   "source": "community"
+  },
+  {
+   "en": "RAWMEN: Food Fighter Arena 🍜",
+   "zh": "RAWMEN: Food Fighter Arena 🍜",
+   "source": "none"
+  },
+  {
+   "en": "Rebel Galaxy",
+   "zh": "勇闯银河系",
+   "source": "community"
+  },
+  {
+   "en": "Recipe for Disaster",
+   "zh": "Recipe for Disaster",
+   "source": "none"
+  },
+  {
+   "en": "Redout 2",
+   "zh": "红视2",
+   "source": "community"
+  },
+  {
+   "en": "Redout: Enhanced Edition",
+   "zh": "红视：增强版",
+   "source": "community"
+  },
+  {
+   "en": "Relicta",
+   "zh": "Relicta",
+   "source": "none"
+  },
+  {
+   "en": "RiME",
+   "zh": "RiME",
+   "source": "none"
+  },
+  {
+   "en": "Ring of Pain",
+   "zh": "苦痛之环",
+   "source": "community"
+  },
+  {
+   "en": "Rise of the Tomb Raider: 20 Year Celebration",
+   "zh": "古墓丽影：崛起 20周年庆典版",
+   "source": "community"
+  },
+  {
+   "en": "Rising Hell",
+   "zh": "Rising Hell",
+   "source": "none"
+  },
+  {
+   "en": "Rising Storm 2: Vietnam",
+   "zh": "风起云涌2：越南",
+   "source": "community"
+  },
+  {
+   "en": "Rival Stars Horse Racing : Desktop Edition",
+   "zh": "Rival Stars Horse Racing : Desktop Edition",
+   "source": "none"
+  },
+  {
+   "en": "River City Girls",
+   "zh": "热血少女",
+   "source": "community"
+  },
+  {
+   "en": "Riverbond",
+   "zh": "Riverbond",
+   "source": "none"
+  },
+  {
+   "en": "Road Redemption",
+   "zh": "公路救赎",
+   "source": "community"
+  },
+  {
+   "en": "ROBOBEAT",
+   "zh": "ROBOBEAT",
+   "source": "none"
+  },
+  {
+   "en": "Rogue Legacy",
+   "zh": "盗贼遗产",
+   "source": "community"
+  },
+  {
+   "en": "RollerCoaster Tycoon® 3: Complete Edition",
+   "zh": "过山车大亨3：完整版",
+   "source": "community"
+  },
+  {
+   "en": "RPG in a Box",
+   "zh": "RPG in a Box",
+   "source": "none"
+  },
+  {
+   "en": "RUINER",
+   "zh": "RUINER",
+   "source": "none"
+  },
+  {
+   "en": "Rustler - Grand Theft Horse",
+   "zh": "强盗：大盗窃马",
+   "source": "community"
+  },
+  {
+   "en": "Sable",
+   "zh": "Sable",
+   "source": "none"
+  },
+  {
+   "en": "Sail Forth",
+   "zh": "Sail Forth",
+   "source": "none"
+  },
+  {
+   "en": "Saints Row",
+   "zh": "黑道圣徒：重启版",
+   "source": "community"
+  },
+  {
+   "en": "Saints Row IV Re-Elected",
+   "zh": "黑道圣徒4：再选版",
+   "source": "community"
+  },
+  {
+   "en": "Saints Row The Third Remastered",
+   "zh": "黑道圣徒3：重制版",
+   "source": "community"
+  },
+  {
+   "en": "Salt and Sanctuary",
+   "zh": "盐与圣地",
+   "source": "community"
+  },
+  {
+   "en": "SAMURAI SHODOWN NEOGEO COLLECTION",
+   "zh": "侍魂 NEOGEO 合集",
+   "source": "community"
+  },
+  {
+   "en": "Sand Patch Grade",
+   "zh": "沙地坡线",
+   "source": "community"
+  },
+  {
+   "en": "Saturnalia",
+   "zh": "Saturnalia",
+   "source": "none"
+  },
+  {
+   "en": "Schnellfahrstrecke Köln-Aachen",
+   "zh": "科隆-亚琛高速铁路",
+   "source": "community"
+  },
+  {
+   "en": "Scourgebringer",
+   "zh": "灾厄逆刃",
+   "source": "community"
+  },
+  {
+   "en": "Second Extinction™",
+   "zh": "二次灭绝",
+   "source": "community"
+  },
+  {
+   "en": "SELECTIONS OF TITAN ART BOOK",
+   "zh": "SELECTIONS OF TITAN ART BOOK",
+   "source": "none"
+  },
+  {
+   "en": "Severed Steel",
+   "zh": "Severed Steel",
+   "source": "none"
+  },
+  {
+   "en": "Shadow of the Tomb Raider: Definitive Edition",
+   "zh": "古墓丽影：暗影 终极版",
+   "source": "community"
+  },
+  {
+   "en": "Shadow Tactics Blades of the Shogun",
+   "zh": "影子战术：将军之刃",
+   "source": "community"
+  },
+  {
+   "en": "Shadow Tactics: Blades of the Shogun",
+   "zh": "影子战术：将军之刃",
+   "source": "community"
+  },
+  {
+   "en": "Shadowrun Hong Kong",
+   "zh": "暗影狂奔：香港",
+   "source": "community"
+  },
+  {
+   "en": "Shadowrun Returns",
+   "zh": "暗影狂奔：归来",
+   "source": "community"
+  },
+  {
+   "en": "Shadowrun: Dragonfall - Director’s Cut",
+   "zh": "暗影狂奔：龙陨 导演剪辑版",
+   "source": "community"
+  },
+  {
+   "en": "shapez",
+   "zh": "异形工厂",
+   "source": "community"
+  },
+  {
+   "en": "Sheltered",
+   "zh": "Sheltered",
+   "source": "none"
+  },
+  {
+   "en": "Shenmue 3",
+   "zh": "莎木3",
+   "source": "community"
+  },
+  {
+   "en": "Shogun Showdown",
+   "zh": "将军对决",
+   "source": "community"
+  },
+  {
+   "en": "Sid Meier's Civilization VI",
+   "zh": "文明6",
+   "source": "community"
+  },
+  {
+   "en": "Sifu",
+   "zh": "师父",
+   "source": "community"
+  },
+  {
+   "en": "SKALD Against the Black Priory",
+   "zh": "SKALD Against the Black Priory",
+   "source": "none"
+  },
+  {
+   "en": "Sker Ritual",
+   "zh": "Sker Ritual",
+   "source": "none"
+  },
+  {
+   "en": "Sky Racket",
+   "zh": "Sky Racket",
+   "source": "none"
+  },
+  {
+   "en": "Sludge Life",
+   "zh": "污泥人生",
+   "source": "community"
+  },
+  {
+   "en": "Sol Cesto",
+   "zh": "Sol Cesto",
+   "source": "none"
+  },
+  {
+   "en": "Solitairica",
+   "zh": "Solitairica",
+   "source": "none"
+  },
+  {
+   "en": "SOMA",
+   "zh": "活体脑细胞",
+   "source": "community"
+  },
+  {
+   "en": "Songs of Conquest",
+   "zh": "征服之歌",
+   "source": "community"
+  },
+  {
+   "en": "Sonic Mania",
+   "zh": "索尼克：狂欢",
+   "source": "community"
+  },
+  {
+   "en": "Soulstice",
+   "zh": "Soulstice",
+   "source": "none"
+  },
+  {
+   "en": "Speed Brawl",
+   "zh": "Speed Brawl",
+   "source": "none"
+  },
+  {
+   "en": "Spelldrifter",
+   "zh": "Spelldrifter",
+   "source": "none"
+  },
+  {
+   "en": "Spirit of the North",
+   "zh": "北方之魂",
+   "source": "community"
+  },
+  {
+   "en": "STALZONE",
+   "zh": "STALZONE",
+   "source": "none"
+  },
+  {
+   "en": "Star Wars Squadrons",
+   "zh": "星球大战：战机中队",
+   "source": "community"
+  },
+  {
+   "en": "STAR WARS™ Battlefront™ II: Celebration Edition",
+   "zh": "星球大战：前线2 庆典版",
+   "source": "community"
+  },
+  {
+   "en": "STAR WARS™ Knights of the Old Republic™",
+   "zh": "星球大战：旧共和国武士",
+   "source": "community"
+  },
+  {
+   "en": "Stick it to the Man",
+   "zh": "Stick it to the Man",
+   "source": "none"
+  },
+  {
+   "en": "Stories Untold",
+   "zh": "未诉往事",
+   "source": "community"
+  },
+  {
+   "en": "Stranded Deep",
+   "zh": "荒岛求生",
+   "source": "community"
+  },
+  {
+   "en": "Strange Horticulture",
+   "zh": "奇异园艺",
+   "source": "community"
+  },
+  {
+   "en": "Stranger Things 3: The Game",
+   "zh": "怪奇物语3：游戏版",
+   "source": "community"
+  },
+  {
+   "en": "Styx: Master of Shadows",
+   "zh": "冥河：暗影大师",
+   "source": "community"
+  },
+  {
+   "en": "Styx: Shards of Darkness - Deluxe Edition",
+   "zh": "冥河：黑暗碎片 豪华版",
+   "source": "community"
+  },
+  {
+   "en": "Submerged Hidden Depths",
+   "zh": "Submerged Hidden Depths",
+   "source": "none"
+  },
+  {
+   "en": "Sundered Eldritch Edition",
+   "zh": "Sundered Eldritch Edition",
+   "source": "none"
+  },
+  {
+   "en": "Sunless Sea",
+   "zh": "无光之海",
+   "source": "community"
+  },
+  {
+   "en": "Super Meat Boy Forever",
+   "zh": "超级食肉男孩：永远",
+   "source": "community"
+  },
+  {
+   "en": "Super Space Club",
+   "zh": "Super Space Club",
+   "source": "none"
+  },
+  {
+   "en": "Superbrothers: Sword & Sworcery EP",
+   "zh": "超级兄弟：剑与巫术 EP",
+   "source": "community"
+  },
+  {
+   "en": "SUPERHOT",
+   "zh": "SUPERHOT",
+   "source": "none"
+  },
+  {
+   "en": "Supraland",
+   "zh": "超级大陆",
+   "source": "community"
+  },
+  {
+   "en": "Surviving Mars",
+   "zh": "火星求生",
+   "source": "community"
+  },
+  {
+   "en": "Surviving the Aftermath",
+   "zh": "劫后余生",
+   "source": "community"
+  },
+  {
+   "en": "System Shock 2: 25th Anniversary Remaster",
+   "zh": "网络奇兵2：25周年重制版",
+   "source": "community"
+  },
+  {
+   "en": "Tales of the Neon Sea",
+   "zh": "迷雾侦探",
+   "source": "steam"
+  },
+  {
+   "en": "Tandem A Tale of Shadows",
+   "zh": "艾玛和泰迪熊：影子历险记",
+   "source": "steam"
+  },
+  {
+   "en": "Telltale Batman Season 1",
+   "zh": "Telltale Batman Season 1",
+   "source": "none"
+  },
+  {
+   "en": "Telltale Batman Season 2",
+   "zh": "Telltale Batman Season 2",
+   "source": "none"
+  },
+  {
+   "en": "Terraforming Mars",
+   "zh": "改造火星",
+   "source": "community"
+  },
+  {
+   "en": "TerraScape",
+   "zh": "愿景之城 TerraScape",
+   "source": "steam"
+  },
+  {
+   "en": "TerraTech",
+   "zh": "泰拉科技",
+   "source": "community"
+  },
+  {
+   "en": "Tharsis",
+   "zh": "Tharsis",
+   "source": "none"
+  },
+  {
+   "en": "The Alto Collection",
+   "zh": "阿尔托合集",
+   "source": "community"
+  },
+  {
+   "en": "The Battle of Polytopia",
+   "zh": "The Battle of Polytopia",
+   "source": "none"
+  },
+  {
+   "en": "The Bridge",
+   "zh": "The Bridge",
+   "source": "none"
+  },
+  {
+   "en": "The Callisto Protocol",
+   "zh": "木卫四协议",
+   "source": "community"
+  },
+  {
+   "en": "The Captain",
+   "zh": "The Captain",
+   "source": "none"
+  },
+  {
+   "en": "The Elder Scrolls Online",
+   "zh": "上古卷轴OL",
+   "source": "community"
+  },
+  {
+   "en": "The End is Nigh",
+   "zh": "末日将至",
+   "source": "community"
+  },
+  {
+   "en": "The Escapists",
+   "zh": "脱逃者",
+   "source": "community"
+  },
+  {
+   "en": "The Escapists 2",
+   "zh": "脱逃者2",
+   "source": "community"
+  },
+  {
+   "en": "The Evil Within 2",
+   "zh": "恶灵附身2",
+   "source": "community"
+  },
+  {
+   "en": "The Fall",
+   "zh": "The Fall",
+   "source": "none"
+  },
+  {
+   "en": "The Forest Quartet",
+   "zh": "The Forest Quartet",
+   "source": "none"
+  },
+  {
+   "en": "The Jackbox Party Pack 4",
+   "zh": "杰克盒子的派对游戏包4",
+   "source": "community"
+  },
+  {
+   "en": "The Last Stand: Aftermath",
+   "zh": "The Last Stand: Aftermath",
+   "source": "none"
+  },
+  {
+   "en": "The Lion's Song",
+   "zh": "狮子之歌",
+   "source": "community"
+  },
+  {
+   "en": "The Long Dark",
+   "zh": "漫漫长夜",
+   "source": "community"
+  },
+  {
+   "en": "The Long Dark: Wintermute",
+   "zh": "The Long Dark: Wintermute",
+   "source": "none"
+  },
+  {
+   "en": "The Lord of The Rings: Return to Moria™",
+   "zh": "指环王：重返摩瑞亚",
+   "source": "community"
+  },
+  {
+   "en": "The Messenger",
+   "zh": "信使",
+   "source": "community"
+  },
+  {
+   "en": "The Operator",
+   "zh": "The Operator",
+   "source": "none"
+  },
+  {
+   "en": "The Outer Worlds",
+   "zh": "天外世界",
+   "source": "community"
+  },
+  {
+   "en": "The Outer Worlds Peril on Gorgon",
+   "zh": "天外世界：戈耳工危机",
+   "source": "community"
+  },
+  {
+   "en": "The Outer Worlds: Murder on Eridanos",
+   "zh": "天外世界：埃里达诺斯谋杀案",
+   "source": "community"
+  },
+  {
+   "en": "The Outer Worlds: Spacer's Choice Edition",
+   "zh": "天外世界：太空者精选版",
+   "source": "community"
+  },
+  {
+   "en": "The Silent Age",
+   "zh": "沉默时代",
+   "source": "community"
+  },
+  {
+   "en": "The Sims™ 4",
+   "zh": "模拟人生4",
+   "source": "community"
+  },
+  {
+   "en": "The Spectrum Retreat",
+   "zh": "The Spectrum Retreat",
+   "source": "none"
+  },
+  {
+   "en": "The Spirit and the Mouse",
+   "zh": "The Spirit and the Mouse",
+   "source": "none"
+  },
+  {
+   "en": "The Stanley Parable",
+   "zh": "史丹利的寓言",
+   "source": "community"
+  },
+  {
+   "en": "The Stone of Madness",
+   "zh": "疯狂之石",
+   "source": "community"
+  },
+  {
+   "en": "The Talos Principle",
+   "zh": "塔罗斯的法则",
+   "source": "steam"
+  },
+  {
+   "en": "The Textorcist",
+   "zh": "The Textorcist",
+   "source": "none"
+  },
+  {
+   "en": "The Vanishing of Ethan Carter",
+   "zh": "伊森卡特的消失",
+   "source": "community"
+  },
+  {
+   "en": "The Vanishing of Ethan Carter Redux",
+   "zh": "伊森卡特的消失：重制版",
+   "source": "community"
+  },
+  {
+   "en": "The Wolf Among Us",
+   "zh": "我们身边的狼",
+   "source": "community"
+  },
+  {
+   "en": "The World Next Door",
+   "zh": "The World Next Door",
+   "source": "none"
+  },
+  {
+   "en": "theHunter: Call of the Wild™",
+   "zh": "猎人：野性的呼唤",
+   "source": "community"
+  },
+  {
+   "en": "Them's Fightin' Herds",
+   "zh": "Them's Fightin' Herds",
+   "source": "none"
+  },
+  {
+   "en": "Thief",
+   "zh": "神偷",
+   "source": "community"
+  },
+  {
+   "en": "This War of Mine",
+   "zh": "这是我的战争",
+   "source": "community"
+  },
+  {
+   "en": "Ticket To Ride: Classic Edition",
+   "zh": "车票之旅：经典版",
+   "source": "community"
+  },
+  {
+   "en": "Tiny Tina's Assault on Dragon Keep: A Wonderlands One-shot Adventure",
+   "zh": "小缇娜的龙堡之袭：仙境奇兵单次冒险",
+   "source": "community"
+  },
+  {
+   "en": "Tiny Tina's Wonderlands",
+   "zh": "小缇娜的奇幻之地",
+   "source": "community"
+  },
+  {
+   "en": "ToeJam & Earl: Back in the Groove!",
+   "zh": "ToeJam & Earl: Back in the Groove!",
+   "source": "none"
+  },
+  {
+   "en": "TOMAK: Save the Earth Regeneration",
+   "zh": "TOMAK: Save the Earth Regeneration",
+   "source": "none"
+  },
+  {
+   "en": "Tomb Raider GAME OF THE YEAR EDITION",
+   "zh": "古墓丽影9 年度版",
+   "source": "community"
+  },
+  {
+   "en": "Torchlight II",
+   "zh": "火炬之光2",
+   "source": "community"
+  },
+  {
+   "en": "Tormentor X Punisher",
+   "zh": "Tormentor X Punisher",
+   "source": "none"
+  },
+  {
+   "en": "Total War: WARHAMMER",
+   "zh": "全面战争：战锤",
+   "source": "community"
+  },
+  {
+   "en": "Total War: WARHAMMER III",
+   "zh": "全面战争：战锤3",
+   "source": "community"
+  },
+  {
+   "en": "Totally Accurate Battle Simulator",
+   "zh": "全面战争模拟器",
+   "source": "community"
+  },
+  {
+   "en": "Totally Reliable Delivery Service",
+   "zh": "Totally Reliable Delivery Service",
+   "source": "none"
+  },
+  {
+   "en": "Touch Type Tale",
+   "zh": "Touch Type Tale",
+   "source": "none"
+  },
+  {
+   "en": "Towerfall Ascension",
+   "zh": "Towerfall Ascension",
+   "source": "none"
+  },
+  {
+   "en": "Train Sim World 2",
+   "zh": "模拟火车世界2",
+   "source": "community"
+  },
+  {
+   "en": "Train Sim World® 4 Compatible: Bakerloo Line",
+   "zh": "模拟火车世界4 兼容：贝克卢线",
+   "source": "community"
+  },
+  {
+   "en": "Train Sim World® 4 Compatible: Sand Patch Grade",
+   "zh": "模拟火车世界4 兼容：沙地坡线",
+   "source": "community"
+  },
+  {
+   "en": "Train Sim World® 4 Compatible: Schnellfahrstrecke Köln-Aachen",
+   "zh": "模拟火车世界4 兼容：科隆-亚琛高速铁路",
+   "source": "community"
+  },
+  {
+   "en": "Train Sim World® 5: Bakerloo Line",
+   "zh": "Train Sim World® 5: Bakerloo Line",
+   "source": "none"
+  },
+  {
+   "en": "Train Sim World® 5: Sand Patch Grade",
+   "zh": "Train Sim World® 5: Sand Patch Grade",
+   "source": "none"
+  },
+  {
+   "en": "Train Sim World® 5: Schnellfahrstrecke Köln-Aachen",
+   "zh": "Train Sim World® 5: Schnellfahrstrecke Köln-Aachen",
+   "source": "none"
+  },
+  {
+   "en": "Train Sim World® 6: Bakerloo Line",
+   "zh": "Train Sim World® 6: Bakerloo Line",
+   "source": "none"
+  },
+  {
+   "en": "Train Sim World® 6: Sand Patch Grade",
+   "zh": "Train Sim World® 6: Sand Patch Grade",
+   "source": "none"
+  },
+  {
+   "en": "Train Sim World® 6: Schnellfahrstrecke Köln-Aachen Remastered",
+   "zh": "Train Sim World® 6: Schnellfahrstrecke Köln-Aachen Remastered",
+   "source": "none"
+  },
+  {
+   "en": "Train Sim World® 7: Bakerloo Line",
+   "zh": "Train Sim World® 7: Bakerloo Line",
+   "source": "none"
+  },
+  {
+   "en": "Train Sim World® 7: Sand Patch Grade",
+   "zh": "Train Sim World® 7: Sand Patch Grade",
+   "source": "none"
+  },
+  {
+   "en": "Train Sim World® 7: Schnellfahrstrecke Köln-Aachen Remastered",
+   "zh": "Train Sim World® 7: Schnellfahrstrecke Köln-Aachen Remastered",
+   "source": "none"
+  },
+  {
+   "en": "Train Valley 2",
+   "zh": "火车山谷2",
+   "source": "community"
+  },
+  {
+   "en": "Trash Goblin",
+   "zh": "Trash Goblin",
+   "source": "none"
+  },
+  {
+   "en": "Tropico 5",
+   "zh": "海岛大亨5",
+   "source": "community"
+  },
+  {
+   "en": "Tunche",
+   "zh": "Tunche",
+   "source": "none"
+  },
+  {
+   "en": "Turmoil",
+   "zh": "Turmoil",
+   "source": "none"
+  },
+  {
+   "en": "Turnip Boy Commits Tax Evasion",
+   "zh": "芜菁大侠逃税记",
+   "source": "community"
+  },
+  {
+   "en": "Turnip Boy Robs a Bank",
+   "zh": "芜菁大侠抢银行",
+   "source": "community"
+  },
+  {
+   "en": "Two Point Hospital",
+   "zh": "双点医院",
+   "source": "community"
+  },
+  {
+   "en": "Tyranny - Gold Edition",
+   "zh": "暴君：黄金版",
+   "source": "community"
+  },
+  {
+   "en": "Ultra HD Texture Pack",
+   "zh": "超高清材质包",
+   "source": "community"
+  },
+  {
+   "en": "Undying",
+   "zh": "Undying",
+   "source": "none"
+  },
+  {
+   "en": "Universe for Sale",
+   "zh": "Universe for Sale",
+   "source": "none"
+  },
+  {
+   "en": "Unrailed",
+   "zh": "一起开火车",
+   "source": "community"
+  },
+  {
+   "en": "Vampire Survivors",
+   "zh": "吸血鬼幸存者",
+   "source": "community"
+  },
+  {
+   "en": "Vampyr",
+   "zh": "吸血鬼",
+   "source": "community"
+  },
+  {
+   "en": "Viewfinder",
+   "zh": "取景器",
+   "source": "community"
+  },
+  {
+   "en": "Void Bastards",
+   "zh": "虚空恶棍",
+   "source": "community"
+  },
+  {
+   "en": "Voidwrought",
+   "zh": "Voidwrought",
+   "source": "none"
+  },
+  {
+   "en": "Wargame: Red Dragon",
+   "zh": "战争游戏：红龙",
+   "source": "community"
+  },
+  {
+   "en": "Warhammer 40,000: Mechanicus - Standard Edition",
+   "zh": "战锤40K：机械神教 标准版",
+   "source": "community"
+  },
+  {
+   "en": "Warpips",
+   "zh": "小兵大战",
+   "source": "community"
+  },
+  {
+   "en": "We Were Here Together",
+   "zh": "We Were Here Together",
+   "source": "none"
+  },
+  {
+   "en": "Wheels of Aurelia",
+   "zh": "Wheels of Aurelia",
+   "source": "none"
+  },
+  {
+   "en": "Where The Water Tastes Like Wine",
+   "zh": "Where The Water Tastes Like Wine",
+   "source": "none"
+  },
+  {
+   "en": "Wilmot's Warehouse",
+   "zh": "Wilmot's Warehouse",
+   "source": "none"
+  },
+  {
+   "en": "Windbound",
+   "zh": "缚风大地",
+   "source": "community"
+  },
+  {
+   "en": "Wizard of Legend",
+   "zh": "传奇巫师",
+   "source": "community"
+  },
+  {
+   "en": "Wolfenstein: The New Order",
+   "zh": "德军总部：新秩序",
+   "source": "community"
+  },
+  {
+   "en": "Wonder Boy The Dragons Trap",
+   "zh": "神奇男孩：龙之陷阱",
+   "source": "community"
+  },
+  {
+   "en": "World of Goo",
+   "zh": "粘粘世界",
+   "source": "community"
+  },
+  {
+   "en": "World War Z",
+   "zh": "僵尸世界大战",
+   "source": "community"
+  },
+  {
+   "en": "Yoku's Island Express",
+   "zh": "尤库岛快递",
+   "source": "community"
+  },
+  {
+   "en": "Yooka-Laylee",
+   "zh": "尤卡莱莉大冒险",
+   "source": "community"
+  },
+  {
+   "en": "Yooka-Laylee and the Impossible Lair",
+   "zh": "Yooka-Laylee and the Impossible Lair",
+   "source": "none"
+  },
+  {
+   "en": "Zero Hour",
+   "zh": "Zero Hour",
+   "source": "none"
+  },
+  {
+   "en": "Zoeti",
+   "zh": "Zoeti",
+   "source": "none"
+  },
+  {
+   "en": "《Against All Odds》",
+   "zh": "《Against All Odds》",
+   "source": "none"
+  },
+  {
+   "en": "《Alba - A Wildlife Adventure》",
+   "zh": "阿尔巴：野生动物冒险",
+   "source": "community"
+  },
+  {
+   "en": "《Amnesia: The Bunker》",
+   "zh": "失忆症：地堡",
+   "source": "community"
+  },
+  {
+   "en": "《Ancient Enemy》",
+   "zh": "远古之敌",
+   "source": "community"
+  },
+  {
+   "en": "《art of rally》 Standard Edition",
+   "zh": "《art of rally》 Standard Edition",
+   "source": "none"
+  },
+  {
+   "en": "《Astro Duel 2》",
+   "zh": "《Astro Duel 2》",
+   "source": "none"
+  },
+  {
+   "en": "《Bendy and the Ink Machine》",
+   "zh": "班迪与墨水机器",
+   "source": "community"
+  },
+  {
+   "en": "《City of Gangsters》",
+   "zh": "黑帮之城",
+   "source": "community"
+  },
+  {
+   "en": "《Cook, Serve, Delicious! 3?!》",
+   "zh": "烹调上菜美味3",
+   "source": "community"
+  },
+  {
+   "en": "《Cursed to Golf》",
+   "zh": "诅咒高尔夫",
+   "source": "community"
+  },
+  {
+   "en": "《Disco Elysium - The Final Cut》",
+   "zh": "极乐迪斯科：最终剪辑版",
+   "source": "community"
+  },
+  {
+   "en": "《Evoland》传奇版",
+   "zh": "《Evoland》传奇版",
+   "source": "epic"
+  },
+  {
+   "en": "《Figment 2: Creed Valley》",
+   "zh": "虚构世界2：信念峡谷",
+   "source": "community"
+  },
+  {
+   "en": "《Filament》",
+   "zh": "《Filament》",
+   "source": "none"
+  },
+  {
+   "en": "《Foretales》",
+   "zh": "预言奇谈",
+   "source": "steam"
+  },
+  {
+   "en": "《Idle Champions of the Forgotten Realms》",
+   "zh": "《Idle Champions of the Forgotten Realms》",
+   "source": "none"
+  },
+  {
+   "en": "《INSIDE》",
+   "zh": "《INSIDE》",
+   "source": "none"
+  },
+  {
+   "en": "《Insurmountable》",
+   "zh": "孤山难越 Insurmountable",
+   "source": "steam"
+  },
+  {
+   "en": "《Jotunnslayer: Hordes of Hel》",
+   "zh": "巨人杀手：暗黑之潮",
+   "source": "steam"
+  },
+  {
+   "en": "《Monument Valley II》",
+   "zh": "纪念碑谷2",
+   "source": "community"
+  },
+  {
+   "en": "《Monument Valley II》",
+   "zh": "纪念碑谷2",
+   "source": "community"
+  },
+  {
+   "en": "《Mutazione》",
+   "zh": "《Mutazione》",
+   "source": "none"
+  },
+  {
+   "en": "《PAYDAY 2》",
+   "zh": "收获日2",
+   "source": "community"
+  },
+  {
+   "en": "《Predecessor》",
+   "zh": "先驱",
+   "source": "steam"
+  },
+  {
+   "en": "《Remnant: From the Ashes》",
+   "zh": "遗迹：灰烬重生",
+   "source": "community"
+  },
+  {
+   "en": "《Return to Ash》",
+   "zh": "《Return to Ash》",
+   "source": "none"
+  },
+  {
+   "en": "《Rise of Industry》",
+   "zh": "《Rise of Industry》",
+   "source": "none"
+  },
+  {
+   "en": "《Rogue Waters》",
+   "zh": "《Rogue Waters》",
+   "source": "none"
+  },
+  {
+   "en": "《Sherlock Holmes:Crimes and Punishments》",
+   "zh": "福尔摩斯：罪与罚",
+   "source": "community"
+  },
+  {
+   "en": "《Slain: Back From Hell》",
+   "zh": "《Slain: Back From Hell》",
+   "source": "none"
+  },
+  {
+   "en": "《Snakebird Complete》",
+   "zh": "蛇鹈鸟：完整版",
+   "source": "community"
+  },
+  {
+   "en": "《Sorry We’re Closed》",
+   "zh": "《Sorry We’re Closed》",
+   "source": "none"
+  },
+  {
+   "en": "《TOEM》",
+   "zh": "《TOEM》",
+   "source": "none"
+  },
+  {
+   "en": "《Town of Salem 2》",
+   "zh": "塞勒姆小镇2",
+   "source": "community"
+  },
+  {
+   "en": "《Trine 2: Complete Story》",
+   "zh": "三位一体2：完整故事",
+   "source": "community"
+  },
+  {
+   "en": "《Trine 3: The Artifacts of Power》",
+   "zh": "三位一体3：权柄圣器",
+   "source": "community"
+  },
+  {
+   "en": "《Trine 4: Definitive Edition》",
+   "zh": "三位一体4：噩梦王子 终极版",
+   "source": "community"
+  },
+  {
+   "en": "《Trine Enchanted Edition》",
+   "zh": "三位一体：增强版",
+   "source": "community"
+  },
+  {
+   "en": "《while True: learn()》",
+   "zh": "《while True: learn()》",
+   "source": "none"
+  },
+  {
+   "en": "《Wildcat Gun Machine》",
+   "zh": "《Wildcat Gun Machine》",
+   "source": "none"
+  },
+  {
+   "en": "《割草模拟器》/ Lawn Mowing Simulator",
+   "zh": "《割草模拟器》/ Lawn Mowing Simulator",
+   "source": "epic"
+  },
+  {
+   "en": "《孤星猎人》",
+   "zh": "《孤星猎人》",
+   "source": "epic"
+  },
+  {
+   "en": "《幽灵行者 2》",
+   "zh": "《幽灵行者 2》",
+   "source": "epic"
+  },
+  {
+   "en": "《战舰世界》",
+   "zh": "《战舰世界》",
+   "source": "epic"
+  },
+  {
+   "en": "《波坦尼庄园》",
+   "zh": "《波坦尼庄园》",
+   "source": "epic"
+  },
+  {
+   "en": "《荒野的召唤：垂钓者™》",
+   "zh": "《荒野的召唤：垂钓者™》",
+   "source": "epic"
+  },
+  {
+   "en": "《赤痕·：夜之仪式》",
+   "zh": "《赤痕·：夜之仪式》",
+   "source": "epic"
+  },
+  {
+   "en": "《龙腾世纪：审判》年度版",
+   "zh": "《龙腾世纪：审判》年度版",
+   "source": "epic"
+  },
+  {
+   "en": "全面战争：三国",
+   "zh": "全面战争：三国",
+   "source": "epic"
+  },
+  {
+   "en": "卡牌之王",
+   "zh": "卡牌之王",
+   "source": "epic"
+  },
+  {
+   "en": "土豆兄弟(Brotato)",
+   "zh": "土豆兄弟(Brotato)",
+   "source": "epic"
+  },
+  {
+   "en": "失落城堡",
+   "zh": "失落城堡",
+   "source": "epic"
+  },
+  {
+   "en": "奥咕和秘密森林",
+   "zh": "奥咕和秘密森林",
+   "source": "epic"
+  },
+  {
+   "en": "巨兽战争：狂暴版",
+   "zh": "巨兽战争：狂暴版",
+   "source": "epic"
+  },
+  {
+   "en": "心灵警探",
+   "zh": "心灵警探",
+   "source": "epic"
+  },
+  {
+   "en": "斗阵骑士 Knightica",
+   "zh": "斗阵骑士 Knightica",
+   "source": "epic"
+  },
+  {
+   "en": "斩妖行",
+   "zh": "斩妖行",
+   "source": "epic"
+  },
+  {
+   "en": "无主星渊",
+   "zh": "无主星渊",
+   "source": "epic"
+  },
+  {
+   "en": "暗面侦探：黑暗中的摸索",
+   "zh": "暗面侦探：黑暗中的摸索",
+   "source": "epic"
+  },
+  {
+   "en": "朝圣者 (Pilgrims)",
+   "zh": "朝圣者 (Pilgrims)",
+   "source": "epic"
+  },
+  {
+   "en": "植物精灵 (Botanicula)",
+   "zh": "植物精灵 (Botanicula)",
+   "source": "epic"
+  },
+  {
+   "en": "毛线先生 (CHUCHEL)",
+   "zh": "毛线先生 (CHUCHEL)",
+   "source": "epic"
+  },
+  {
+   "en": "深埋之星",
+   "zh": "深埋之星",
+   "source": "epic"
+  },
+  {
+   "en": "深空梦里人",
+   "zh": "深空梦里人",
+   "source": "epic"
+  },
+  {
+   "en": "火之石 – 放置点击英雄RPG",
+   "zh": "火之石 – 放置点击英雄RPG",
+   "source": "epic"
+  },
+  {
+   "en": "热血硬派国夫君外传 热血少女2",
+   "zh": "热血硬派国夫君外传 热血少女2",
+   "source": "epic"
+  },
+  {
+   "en": "纪念碑谷（Monument Valley）",
+   "zh": "纪念碑谷（Monument Valley）",
+   "source": "epic"
+  },
+  {
+   "en": "纪念碑谷（Monument Valley）",
+   "zh": "纪念碑谷（Monument Valley）",
+   "source": "epic"
+  },
+  {
+   "en": "纹身大亨",
+   "zh": "纹身大亨",
+   "source": "epic"
+  },
+  {
+   "en": "虎视眈眈 (Out of Sight)",
+   "zh": "虎视眈眈 (Out of Sight)",
+   "source": "epic"
+  },
+  {
+   "en": "钢铁指挥官",
+   "zh": "钢铁指挥官",
+   "source": "epic"
+  },
+  {
+   "en": "银河历险记2 (Samorost 2)",
+   "zh": "银河历险记2 (Samorost 2)",
+   "source": "epic"
+  },
+  {
+   "en": "银河历险记3 (Samorost 3)",
+   "zh": "银河历险记3 (Samorost 3)",
+   "source": "epic"
+  },
+  {
+   "en": "阴暗森林 Darkwood",
+   "zh": "阴暗森林 Darkwood",
+   "source": "epic"
+  },
+  {
+   "en": "霍格沃茨之遗",
+   "zh": "霍格沃茨之遗",
+   "source": "epic"
+  },
+  {
+   "en": "黑暗侦探",
+   "zh": "黑暗侦探",
+   "source": "epic"
+  }
+ ]
+}
